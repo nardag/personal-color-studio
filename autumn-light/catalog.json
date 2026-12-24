@@ -4327,6 +4327,206 @@
         "light": "none",
         "mute": "none"
       }
+    },
+    {
+      "brand": "3CE",
+      "line": "Shine Reflector",
+      "shade": "02 Milky Shadow",
+      "grade": "B",
+      "finish": "Kremowy połysk",
+      "desc": "Light, milky muted beige-brown; a glossy everyday nude. Brand labels it light warm; iColor lists Spring Light and Autumn Mute. Strong first swatch for the Light/Mute overlap, but not an explicit Autumn Light recommendation.",
+      "source": "https://web.icolor.kr/fittem/4034?from=similar_color&optionId=17966",
+      "links": [
+        [
+          "Source",
+          "https://web.icolor.kr/fittem/4034?from=similar_color&optionId=17966"
+        ],
+        [
+          "Brand",
+          "https://www.3cecosmetics.com/all-products/lips/lip-gloss/3ce-shine-reflector?variant=Milky+Shadow"
+        ],
+        [
+          "Color Holic post",
+          "https://www.instagram.com/p/DZEzH3OD2sr/"
+        ]
+      ],
+      "paletteFit": {
+        "light": "related",
+        "mute": "direct"
+      },
+      "id": 132,
+      "name": "3CE Shine Reflector 02 Milky Shadow",
+      "group": "lips",
+      "looks": [],
+      "detail": true,
+      "tags": [
+        "light",
+        "mute"
+      ],
+      "addedMonth": "2026-12",
+      "baseline": false
+    },
+    {
+      "brand": "rom&nd",
+      "line": "Glasting Color Gloss",
+      "shade": "06 Deepen Moor",
+      "grade": "C",
+      "finish": "Błyszczyk",
+      "desc": "Muted warm rose-brown / orange-brown, with medium-low lightness and chroma. Korean personal color consultants recommend it for Autumn Mute; a deeper accent rather than a core Autumn Light nude.",
+      "source": "https://web.icolor.kr/fittem/4064?language=ko&optionId=18081",
+      "links": [
+        [
+          "Source",
+          "https://web.icolor.kr/fittem/4064?language=ko&optionId=18081"
+        ],
+        [
+          "PL – Hebe",
+          "https://www.hebe.pl/romnd-blyszczyk-do-ust-06-deepen-moor-4-g-000000000000724485.html"
+        ],
+        [
+          "Color Holic post",
+          "https://www.instagram.com/p/DZEzH3OD2sr/"
+        ]
+      ],
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      },
+      "id": 133,
+      "name": "rom&nd Glasting Color Gloss 06 Deepen Moor",
+      "group": "lips",
+      "looks": [],
+      "detail": true,
+      "tags": [
+        "mute"
+      ],
+      "addedMonth": "2026-12",
+      "baseline": false
+    },
+    {
+      "brand": "AOU",
+      "line": "Glowy Tint Balm",
+      "shade": "06 Peanut Balm",
+      "grade": "C",
+      "finish": "Balsam z połyskiem",
+      "desc": "Glossy warm pink-beige / peanut rose on light application, warmer red-brown when layered. Autumn warm wearer recommendation; exact Light or Mute subtype not verified. A light coat is worth testing; some reviewers report it reads redder than expected.",
+      "source": "https://www.glowpick.com/reviews/7329571",
+      "links": [
+        [
+          "Source",
+          "https://www.glowpick.com/reviews/7329571"
+        ],
+        [
+          "Brand",
+          "https://aoucosmetics.com/product/glowy-tint-balm-06-peanut-balm-%EA%B8%80%EB%A1%9C%EC%9D%B4-%ED%8B%B4%ED%8A%B8%EB%B0%A4-06-%EB%95%85%EC%BD%A9%EB%B0%A4/60/display/1/"
+        ],
+        [
+          "Autumn wearer",
+          "https://www.hemekolab.com/palette/6490"
+        ],
+        [
+          "Color Holic post",
+          "https://www.instagram.com/p/DZEzH3OD2sr/"
+        ]
+      ],
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "related"
+      },
+      "id": 134,
+      "name": "AOU Glowy Tint Balm 06 Peanut Balm",
+      "group": "lips",
+      "looks": [],
+      "detail": true,
+      "tags": [
+        "light",
+        "mute"
+      ],
+      "addedMonth": "2026-12",
+      "baseline": false
+    },
+    {
+      "brand": "fwee",
+      "line": "3D Voluming Gloss",
+      "shade": "A06 Scotch 30%",
+      "grade": "C",
+      "finish": "Błyszczyk",
+      "desc": "Sheer soft cocoa rose with a warm muted undertone. Lower pigment version is the safer Light test; exact Autumn Light endorsement not verified. The Scotch family has autumn-warm recommendations.",
+      "source": "https://unpa.me/reviews/289742",
+      "links": [
+        [
+          "Source",
+          "https://unpa.me/reviews/289742"
+        ],
+        [
+          "Brand",
+          "https://fwee.us/products/3d-voluming-gloss"
+        ],
+        [
+          "EU retailer",
+          "https://eu.lewkin.com/pl-pl/products/3d-voluming-gloss-5-3g"
+        ],
+        [
+          "Color Holic post",
+          "https://www.instagram.com/p/DZEzH3OD2sr/"
+        ]
+      ],
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "related"
+      },
+      "id": 135,
+      "name": "fwee 3D Voluming Gloss A06 Scotch 30%",
+      "group": "lips",
+      "looks": [],
+      "detail": true,
+      "tags": [
+        "light",
+        "mute"
+      ],
+      "addedMonth": "2026-12",
+      "baseline": false
+    },
+    {
+      "brand": "fwee",
+      "line": "3D Voluming Gloss",
+      "shade": "B06 Scotch 70%",
+      "grade": "C",
+      "finish": "Błyszczyk",
+      "desc": "Richer cocoa rose-brown with high gloss. An Autumn Mute wearer explicitly recommends 70% Scotch in a disclosed product review; more pigmented than 30%, so prefer it as a stronger Autumn Mute lip.",
+      "source": "https://www.glowpick.com/products/171082/expression?expressionId=477",
+      "links": [
+        [
+          "Source",
+          "https://www.glowpick.com/products/171082/expression?expressionId=477"
+        ],
+        [
+          "Brand",
+          "https://fwee.us/products/3d-voluming-gloss"
+        ],
+        [
+          "EU retailer",
+          "https://eu.lewkin.com/pl-pl/products/3d-voluming-gloss-5-3g"
+        ],
+        [
+          "Color Holic post",
+          "https://www.instagram.com/p/DZEzH3OD2sr/"
+        ]
+      ],
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      },
+      "id": 136,
+      "name": "fwee 3D Voluming Gloss B06 Scotch 70%",
+      "group": "lips",
+      "looks": [],
+      "detail": true,
+      "tags": [
+        "mute"
+      ],
+      "addedMonth": "2026-12",
+      "baseline": false
     }
   ],
   "groups": [
@@ -4468,7 +4668,8 @@
     "photos-01.json",
     "photos-02.json",
     "photos-03.json",
-    "photos-04.json"
+    "photos-04.json",
+    "photos-05.json"
   ],
   "mutePicks": [
     10,
