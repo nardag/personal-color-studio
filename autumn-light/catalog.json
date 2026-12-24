@@ -31,7 +31,11 @@
         "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "none"
+      }
     },
     {
       "id": 2,
@@ -62,7 +66,11 @@
         "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "none"
+      }
     },
     {
       "id": 3,
@@ -93,7 +101,11 @@
         "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "none"
+      }
     },
     {
       "id": 4,
@@ -124,7 +136,11 @@
         "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "none"
+      }
     },
     {
       "id": 5,
@@ -150,10 +166,15 @@
       "looks": [],
       "detail": false,
       "tags": [
-        "light"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "direct"
+      }
     },
     {
       "id": 6,
@@ -184,7 +205,11 @@
         "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "none"
+      }
     },
     {
       "id": 7,
@@ -213,7 +238,11 @@
         "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "none"
+      }
     },
     {
       "id": 8,
@@ -239,10 +268,15 @@
       "looks": [],
       "detail": false,
       "tags": [
+        "light",
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "direct"
+      }
     },
     {
       "id": 9,
@@ -271,7 +305,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 10,
@@ -303,10 +341,15 @@
       ],
       "detail": false,
       "tags": [
+        "light",
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "direct"
+      }
     },
     {
       "id": 74,
@@ -332,10 +375,15 @@
       ],
       "source": "https://web.icolor.kr/fittem/1582?optionId=7995",
       "tags": [
+        "light",
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "direct"
+      }
     },
     {
       "id": 75,
@@ -364,7 +412,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 76,
@@ -393,7 +445,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 77,
@@ -423,10 +479,15 @@
       ],
       "source": "https://www.reddit.com/r/AsianBeauty/comments/q9f4k7/",
       "tags": [
+        "light",
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "related"
+      }
     },
     {
       "id": 78,
@@ -459,7 +520,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 79,
@@ -485,10 +550,15 @@
       ],
       "source": "https://loveliner.jp/Liquid",
       "tags": [
-        "candidate"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "candidate"
+      }
     },
     {
       "id": 80,
@@ -518,10 +588,15 @@
       ],
       "source": "https://www.watsons.co.th/en/maybelline-maybelline-ultra-color-eyeliner-milk/p/BP_321596",
       "tags": [
-        "candidate"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "candidate"
+      }
     },
     {
       "id": 81,
@@ -547,10 +622,15 @@
       ],
       "source": "",
       "tags": [
-        "candidate"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "candidate"
+      }
     },
     {
       "id": 82,
@@ -576,10 +656,15 @@
       ],
       "source": "",
       "tags": [
-        "candidate"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "candidate"
+      }
     },
     {
       "id": 83,
@@ -605,10 +690,14 @@
       ],
       "source": "https://www.glowpick.com/products/183326/reviews?keywordId=19",
       "tags": [
-        "candidate"
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "candidate"
+      }
     },
     {
       "id": 84,
@@ -633,7 +722,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 11,
@@ -664,7 +757,11 @@
         "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "none"
+      }
     },
     {
       "id": 12,
@@ -689,7 +786,11 @@
         "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "none"
+      }
     },
     {
       "id": 13,
@@ -714,7 +815,11 @@
         "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "none"
+      }
     },
     {
       "id": 14,
@@ -736,11 +841,14 @@
       "looks": [],
       "detail": false,
       "tags": [
-        "light",
-        "mute"
+        "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "none"
+      }
     },
     {
       "id": 15,
@@ -765,7 +873,11 @@
         "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "none"
+      }
     },
     {
       "id": 16,
@@ -796,7 +908,11 @@
         "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "related",
+        "mute": "none"
+      }
     },
     {
       "id": 17,
@@ -824,10 +940,15 @@
       ],
       "detail": false,
       "tags": [
+        "light",
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "direct"
+      }
     },
     {
       "id": 18,
@@ -856,7 +977,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 85,
@@ -878,10 +1003,14 @@
       ],
       "source": "",
       "tags": [
-        "candidate"
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "candidate"
+      }
     },
     {
       "id": 86,
@@ -911,10 +1040,15 @@
       ],
       "source": "https://www.hwahae.co.kr/products/2123002",
       "tags": [
+        "light",
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "direct"
+      }
     },
     {
       "id": 87,
@@ -936,10 +1070,15 @@
       ],
       "source": "",
       "tags": [
-        "candidate"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "candidate"
+      }
     },
     {
       "id": 88,
@@ -968,7 +1107,11 @@
         "candidate"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 19,
@@ -990,10 +1133,15 @@
       "looks": [],
       "detail": false,
       "tags": [
-        "light"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "direct"
+      }
     },
     {
       "id": 20,
@@ -1018,7 +1166,11 @@
         "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "none"
+      }
     },
     {
       "id": 21,
@@ -1044,10 +1196,15 @@
       "looks": [],
       "detail": true,
       "tags": [
-        "light"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "related",
+        "mute": "related"
+      }
     },
     {
       "id": 22,
@@ -1079,7 +1236,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "related",
+        "mute": "direct"
+      }
     },
     {
       "id": 23,
@@ -1105,10 +1266,15 @@
       "looks": [],
       "detail": false,
       "tags": [
-        "light"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "related",
+        "mute": "related"
+      }
     },
     {
       "id": 24,
@@ -1134,10 +1300,15 @@
       "looks": [],
       "detail": false,
       "tags": [
-        "candidate"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "candidate"
+      }
     },
     {
       "id": 25,
@@ -1169,10 +1340,15 @@
       ],
       "detail": false,
       "tags": [
-        "candidate"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "candidate"
+      }
     },
     {
       "id": 26,
@@ -1203,7 +1379,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 27,
@@ -1232,7 +1412,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 28,
@@ -1265,7 +1449,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 29,
@@ -1298,7 +1486,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 89,
@@ -1327,7 +1519,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 90,
@@ -1356,7 +1552,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 30,
@@ -1382,10 +1582,15 @@
       "looks": [],
       "detail": false,
       "tags": [
-        "candidate"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "candidate"
+      }
     },
     {
       "id": 31,
@@ -1411,10 +1616,14 @@
       "looks": [],
       "detail": false,
       "tags": [
-        "candidate"
+        "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "none"
+      }
     },
     {
       "id": 32,
@@ -1444,10 +1653,15 @@
       "looks": [],
       "detail": false,
       "tags": [
-        "candidate"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "candidate"
+      }
     },
     {
       "id": 91,
@@ -1469,10 +1683,15 @@
       ],
       "source": "",
       "tags": [
-        "candidate"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "candidate"
+      }
     },
     {
       "id": 92,
@@ -1494,10 +1713,15 @@
       ],
       "source": "",
       "tags": [
-        "candidate"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "candidate"
+      }
     },
     {
       "id": 93,
@@ -1523,10 +1747,14 @@
       ],
       "source": "",
       "tags": [
-        "candidate"
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "candidate"
+      }
     },
     {
       "id": 94,
@@ -1556,10 +1784,15 @@
       ],
       "source": "https://global.oliveyoung.com/product/detail?prdtNo=GA230619251",
       "tags": [
+        "light",
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "related"
+      }
     },
     {
       "id": 95,
@@ -1585,10 +1818,15 @@
       ],
       "source": "https://web.icolor.kr/fittem/3436?optionId=15714",
       "tags": [
+        "light",
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "related"
+      }
     },
     {
       "id": 96,
@@ -1618,10 +1856,15 @@
       ],
       "source": "https://www.glowpick.com/products/165770/expression?expressionId=477",
       "tags": [
+        "light",
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "related"
+      }
     },
     {
       "id": 97,
@@ -1650,7 +1893,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 98,
@@ -1680,10 +1927,15 @@
       ],
       "source": "https://unpa.me/reviews/304895",
       "tags": [
+        "light",
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "related"
+      }
     },
     {
       "id": 99,
@@ -1705,10 +1957,14 @@
       ],
       "source": "",
       "tags": [
-        "candidate"
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "candidate"
+      }
     },
     {
       "id": 100,
@@ -1734,10 +1990,15 @@
       ],
       "source": "https://www.maccosmetics.com/products/lip-pencil?shade=Subculture",
       "tags": [
-        "candidate"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "candidate"
+      }
     },
     {
       "id": 101,
@@ -1763,10 +2024,15 @@
       ],
       "source": "https://www.yesstyle.com/en/dasique-mood-blur-lip-pencil-10-colors-10-mood-cocoa/info.html/pid.1124811081",
       "tags": [
-        "candidate"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "candidate"
+      }
     },
     {
       "id": 102,
@@ -1788,10 +2054,14 @@
       ],
       "source": "https://heartpercent.us/products/heart-percent-dote-on-mood-lip-pencil-slim-0-4g",
       "tags": [
-        "candidate"
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "candidate"
+      }
     },
     {
       "id": 103,
@@ -1813,10 +2083,15 @@
       ],
       "source": "",
       "tags": [
-        "candidate"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "candidate"
+      }
     },
     {
       "id": 104,
@@ -1838,10 +2113,15 @@
       ],
       "source": "",
       "tags": [
-        "candidate"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "candidate"
+      }
     },
     {
       "id": 105,
@@ -1863,10 +2143,14 @@
       ],
       "source": "",
       "tags": [
-        "candidate"
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "candidate"
+      }
     },
     {
       "id": 33,
@@ -1898,7 +2182,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "direct"
+      }
     },
     {
       "id": 34,
@@ -1924,10 +2212,15 @@
       "looks": [],
       "detail": false,
       "tags": [
-        "light"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "direct"
+      }
     },
     {
       "id": 35,
@@ -1957,7 +2250,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "direct"
+      }
     },
     {
       "id": 36,
@@ -1988,7 +2285,11 @@
         "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "related",
+        "mute": "none"
+      }
     },
     {
       "id": 37,
@@ -2019,7 +2320,11 @@
         "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "related",
+        "mute": "none"
+      }
     },
     {
       "id": 106,
@@ -2053,7 +2358,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "related",
+        "mute": "direct"
+      }
     },
     {
       "id": 38,
@@ -2086,7 +2395,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 39,
@@ -2114,10 +2427,14 @@
       ],
       "detail": false,
       "tags": [
-        "candidate"
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 40,
@@ -2146,7 +2463,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "related"
+      }
     },
     {
       "id": 41,
@@ -2175,7 +2496,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "related"
+      }
     },
     {
       "id": 42,
@@ -2204,7 +2529,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "related"
+      }
     },
     {
       "id": 43,
@@ -2233,7 +2562,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "related"
+      }
     },
     {
       "id": 44,
@@ -2259,10 +2592,14 @@
       "looks": [],
       "detail": false,
       "tags": [
-        "candidate"
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "candidate"
+      }
     },
     {
       "id": 107,
@@ -2295,7 +2632,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "related"
+      }
     },
     {
       "id": 108,
@@ -2324,7 +2665,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 109,
@@ -2353,7 +2698,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 110,
@@ -2379,10 +2728,15 @@
       ],
       "source": "https://www.hwahae.co.kr/products/2074463",
       "tags": [
+        "light",
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "related"
+      }
     },
     {
       "id": 111,
@@ -2411,7 +2765,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 112,
@@ -2433,10 +2791,15 @@
       ],
       "source": "",
       "tags": [
-        "candidate"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "candidate"
+      }
     },
     {
       "id": 113,
@@ -2458,10 +2821,15 @@
       ],
       "source": "",
       "tags": [
-        "candidate"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "candidate"
+      }
     },
     {
       "id": 114,
@@ -2483,10 +2851,14 @@
       ],
       "source": "",
       "tags": [
-        "candidate"
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "candidate"
+      }
     },
     {
       "id": 115,
@@ -2512,10 +2884,14 @@
       ],
       "source": "",
       "tags": [
-        "candidate"
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "candidate"
+      }
     },
     {
       "id": 45,
@@ -2543,10 +2919,15 @@
       ],
       "detail": false,
       "tags": [
+        "light",
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "related"
+      }
     },
     {
       "id": 46,
@@ -2576,10 +2957,15 @@
       "looks": [],
       "detail": false,
       "tags": [
+        "light",
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "related"
+      }
     },
     {
       "id": 47,
@@ -2605,10 +2991,15 @@
       "looks": [],
       "detail": false,
       "tags": [
-        "candidate"
+        "light",
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "candidate"
+      }
     },
     {
       "id": 48,
@@ -2637,7 +3028,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "related"
+      }
     },
     {
       "id": 49,
@@ -2666,7 +3061,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "related"
+      }
     },
     {
       "id": 50,
@@ -2688,10 +3087,14 @@
       "looks": [],
       "detail": true,
       "tags": [
-        "candidate"
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "candidate"
+      }
     },
     {
       "id": 51,
@@ -2713,10 +3116,14 @@
       "looks": [],
       "detail": false,
       "tags": [
-        "candidate"
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "candidate"
+      }
     },
     {
       "id": 52,
@@ -2738,10 +3145,14 @@
       "looks": [],
       "detail": true,
       "tags": [
-        "candidate"
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "candidate"
+      }
     },
     {
       "id": 53,
@@ -2766,7 +3177,11 @@
         "candidate"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 54,
@@ -2801,7 +3216,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "related"
+      }
     },
     {
       "id": 55,
@@ -2827,10 +3246,14 @@
       "looks": [],
       "detail": false,
       "tags": [
-        "candidate"
+        "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "none"
+      }
     },
     {
       "id": 56,
@@ -2856,10 +3279,14 @@
       "looks": [],
       "detail": false,
       "tags": [
-        "candidate"
+        "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "none"
+      }
     },
     {
       "id": 57,
@@ -2885,10 +3312,14 @@
       "looks": [],
       "detail": false,
       "tags": [
-        "candidate"
+        "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "none"
+      }
     },
     {
       "id": 64,
@@ -2917,7 +3348,11 @@
         "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "none"
+      }
     },
     {
       "id": 65,
@@ -2946,7 +3381,11 @@
         "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "none"
+      }
     },
     {
       "id": 66,
@@ -2975,7 +3414,11 @@
         "light"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "none"
+      }
     },
     {
       "id": 58,
@@ -3001,10 +3444,15 @@
       "looks": [],
       "detail": false,
       "tags": [
+        "light",
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "candidate",
+        "mute": "related"
+      }
     },
     {
       "id": 59,
@@ -3030,10 +3478,14 @@
       "looks": [],
       "detail": false,
       "tags": [
-        "candidate"
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "candidate"
+      }
     },
     {
       "id": 60,
@@ -3059,10 +3511,14 @@
       "looks": [],
       "detail": false,
       "tags": [
-        "candidate"
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "candidate"
+      }
     },
     {
       "id": 61,
@@ -3084,10 +3540,14 @@
       "looks": [],
       "detail": false,
       "tags": [
-        "candidate"
+        "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "candidate"
+      }
     },
     {
       "id": 67,
@@ -3112,7 +3572,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "related"
+      }
     },
     {
       "id": 68,
@@ -3141,7 +3605,11 @@
         "mute"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 62,
@@ -3166,7 +3634,11 @@
         "candidate"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 63,
@@ -3191,7 +3663,11 @@
         "candidate"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 69,
@@ -3217,7 +3693,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "direct",
+        "mute": "none"
+      }
     },
     {
       "id": 70,
@@ -3248,7 +3728,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "related",
+        "mute": "direct"
+      }
     },
     {
       "id": 71,
@@ -3275,10 +3759,15 @@
       "detail": false,
       "tags": [
         "light",
+        "mute",
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "related",
+        "mute": "direct"
+      }
     },
     {
       "id": 72,
@@ -3305,10 +3794,15 @@
       "detail": false,
       "tags": [
         "light",
+        "mute",
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "related",
+        "mute": "direct"
+      }
     },
     {
       "id": 73,
@@ -3335,10 +3829,15 @@
       "detail": false,
       "tags": [
         "light",
+        "mute",
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "related",
+        "mute": "direct"
+      }
     },
     {
       "id": 116,
@@ -3368,7 +3867,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "direct"
+      }
     },
     {
       "id": 118,
@@ -3397,7 +3900,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 117,
@@ -3422,7 +3929,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 119,
@@ -3447,7 +3958,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 120,
@@ -3472,7 +3987,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 121,
@@ -3497,7 +4016,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 122,
@@ -3526,7 +4049,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 123,
@@ -3551,7 +4078,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 124,
@@ -3580,7 +4111,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 125,
@@ -3609,7 +4144,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 126,
@@ -3634,7 +4173,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 127,
@@ -3663,7 +4206,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 128,
@@ -3688,7 +4235,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 129,
@@ -3713,7 +4264,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 130,
@@ -3738,7 +4293,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     },
     {
       "id": 131,
@@ -3763,7 +4322,11 @@
         "functional"
       ],
       "addedMonth": "2026-12",
-      "baseline": true
+      "baseline": true,
+      "paletteFit": {
+        "light": "none",
+        "mute": "none"
+      }
     }
   ],
   "groups": [
@@ -3906,5 +4469,19 @@
     "photos-02.json",
     "photos-03.json",
     "photos-04.json"
+  ],
+  "mutePicks": [
+    10,
+    74,
+    78,
+    86,
+    89,
+    90,
+    26,
+    27,
+    33,
+    35,
+    108,
+    111
   ]
 }
