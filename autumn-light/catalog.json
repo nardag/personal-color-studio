@@ -1,0 +1,3648 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-24",
+  "items": [
+    {
+      "id": 1,
+      "brand": "WAKEMAKE",
+      "line": "Soft Blurring Eye Palette",
+      "shade": "03 Sunset Blurring",
+      "name": "WAKEMAKE Soft Blurring Eye Palette 03 Sunset Blurring",
+      "grade": "A",
+      "group": "eyes",
+      "finish": "Paleta • różne efekty",
+      "desc": "Specifically suggested for pale-skinned Autumn Light. One of the first palettes to test.",
+      "source": "https://stibee.com/api/v1.0/emails/share/WoixYnvJz-7Pg3CupocWoNU8LIfouh0",
+      "links": [
+        [
+          "Source",
+          "https://stibee.com/api/v1.0/emails/share/WoixYnvJz-7Pg3CupocWoNU8LIfouh0"
+        ],
+        [
+          "Product / swatches",
+          "https://lipscosme.com/product_patterns/381501"
+        ]
+      ],
+      "looks": [
+        2
+      ],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 2,
+      "brand": "espoir",
+      "line": "Eye Core Palette",
+      "shade": "06 Honey Oat Latte",
+      "name": "espoir Eye Core Palette 06 Honey Oat Latte",
+      "grade": "A",
+      "group": "eyes",
+      "finish": "Paleta • różne efekty",
+      "desc": "Analyst alternative if 2aN New Day feels too dark; especially useful for a very light eye look.",
+      "source": "https://stibee.com/api/v1.0/emails/share/WoixYnvJz-7Pg3CupocWoNU8LIfouh0",
+      "links": [
+        [
+          "Source",
+          "https://stibee.com/api/v1.0/emails/share/WoixYnvJz-7Pg3CupocWoNU8LIfouh0"
+        ],
+        [
+          "Product / swatches",
+          "https://global.oliveyoung.com/product/detail?prdtNo=GA240825104"
+        ]
+      ],
+      "looks": [
+        1
+      ],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 3,
+      "brand": "2aN",
+      "line": "Better Me Eye Palette",
+      "shade": "04 New Day",
+      "name": "2aN Better Me Eye Palette 04 New Day",
+      "grade": "A",
+      "group": "eyes",
+      "finish": "Paleta • różne efekty",
+      "desc": "Warm beige-brown; subtle shading and fine shimmer, including aegyo-sal. Main daily palette in the 16-type guide.",
+      "source": "https://stibee.com/api/v1.0/emails/share/WoixYnvJz-7Pg3CupocWoNU8LIfouh0",
+      "links": [
+        [
+          "Source",
+          "https://stibee.com/api/v1.0/emails/share/WoixYnvJz-7Pg3CupocWoNU8LIfouh0"
+        ],
+        [
+          "Product / swatches",
+          "https://www.yesstyle.com/en/2an-better-me-eye-palette-25-types-01-sunlit/info.html/pid.1129872720"
+        ]
+      ],
+      "looks": [
+        4
+      ],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 4,
+      "brand": "Holika Holika",
+      "line": "My Fave Mood Eye Palette",
+      "shade": "04 Ang Butter",
+      "name": "Holika Holika My Fave Mood Eye Palette 04 Ang Butter",
+      "grade": "A",
+      "group": "eyes",
+      "finish": "Paleta • różne efekty",
+      "desc": "Light-to-medium warm beige/brown suitable for grayish complexion; recommended for Autumn Light.",
+      "source": "https://stibee.com/api/v1.0/emails/share/WoixYnvJz-7Pg3CupocWoNU8LIfouh0",
+      "links": [
+        [
+          "Source",
+          "https://stibee.com/api/v1.0/emails/share/WoixYnvJz-7Pg3CupocWoNU8LIfouh0"
+        ],
+        [
+          "Product / swatches",
+          "https://beautyboxkorea.com/product/holika-holika-my-fave-mood-eye-palette-04-ang-butter-8g-butterbetter-c/59491/"
+        ]
+      ],
+      "looks": [
+        5
+      ],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 5,
+      "brand": "ETUDE",
+      "line": "Play Color Eyes",
+      "shade": "Play It Bearkku • LE",
+      "name": "ETUDE Play Color Eyes Play It Bearkku Limited Edition",
+      "grade": "A",
+      "group": "eyes",
+      "finish": "Paleta • różne efekty",
+      "desc": "Cécile/K tutorial names it for Autumn Light. Limited edition; availability may vary.",
+      "source": "https://www.youtube.com/watch?v=Moz0yKQm4z0&t=49s",
+      "links": [
+        [
+          "Source",
+          "https://www.youtube.com/watch?v=Moz0yKQm4z0&t=49s"
+        ],
+        [
+          "Product / swatches",
+          "https://www.yesstyle.com/en/etude-play-color-eyes-play-it-bearkku-limited-edition-1-pc/info.html/pid.1124803827"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 6,
+      "brand": "Holika Holika",
+      "line": "My Fave Mood Eye Palette",
+      "shade": "12 Fall in Oat",
+      "name": "Holika Holika My Fave Mood Eye Palette 12 Fall in Oat",
+      "grade": "A",
+      "group": "eyes",
+      "finish": "Paleta • różne efekty",
+      "desc": "Pink/coral variation for Autumn Light, also favored for Spring Soft.",
+      "source": "https://stibee.com/api/v1.0/emails/share/WoixYnvJz-7Pg3CupocWoNU8LIfouh0",
+      "links": [
+        [
+          "Source",
+          "https://stibee.com/api/v1.0/emails/share/WoixYnvJz-7Pg3CupocWoNU8LIfouh0"
+        ],
+        [
+          "Product / swatches",
+          "https://maquia.hpplus.jp/blog/mamiyako_maquia/100111/"
+        ]
+      ],
+      "looks": [
+        3
+      ],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 7,
+      "brand": "Peripera",
+      "line": "Ink Pocket Shadow Palette",
+      "shade": "04 You Know What Mute Is",
+      "name": "Peripera Ink Pocket Shadow Palette 04 You Know What Mute Is",
+      "grade": "A",
+      "group": "eyes",
+      "finish": "Paleta • mat",
+      "desc": "Muted pink variation for Autumn Light. Matte eye palette; add separate subtle shimmer if desired.",
+      "source": "https://stibee.com/api/v1.0/emails/share/WoixYnvJz-7Pg3CupocWoNU8LIfouh0",
+      "links": [
+        [
+          "Source",
+          "https://stibee.com/api/v1.0/emails/share/WoixYnvJz-7Pg3CupocWoNU8LIfouh0"
+        ],
+        [
+          "Product / swatches",
+          "https://unpa.me/en-US/community/eyeshadow/15958403"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 8,
+      "brand": "rom&nd",
+      "line": "Better Than Palette",
+      "shade": "05 Shade & Shadow Garden",
+      "name": "rom&nd Better Than Palette 05 Shade & Shadow Garden",
+      "grade": "C",
+      "group": "eyes",
+      "finish": "Paleta • mat",
+      "desc": "Spring Light–Autumn Mute overlap; soft neutral beige and rose-brown mattes. Better candidate than 12 for freshness.",
+      "source": "https://www.youtube.com/watch?v=o2tleUL8Q9g&t=864s",
+      "links": [
+        [
+          "Source",
+          "https://www.youtube.com/watch?v=o2tleUL8Q9g&t=864s"
+        ],
+        [
+          "Product / swatches",
+          "https://kbeautynotes.com/romand-better-than-palette-review/"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 9,
+      "brand": "rom&nd",
+      "line": "Better Than Palette",
+      "shade": "12 Sanded Breeze Garden",
+      "name": "rom&nd Better Than Palette 12 Sanded Breeze Garden",
+      "grade": "C",
+      "group": "eyes",
+      "finish": "Paleta • różne efekty",
+      "desc": "More gray and muted; analysts favor Autumn Mute and deeper types. Lower priority for Autumn Light.",
+      "source": "https://web.icolor.kr/fittem/963?from=similar_color&optionId=19345",
+      "links": [
+        [
+          "Source",
+          "https://web.icolor.kr/fittem/963?from=similar_color&optionId=19345"
+        ],
+        [
+          "Product / swatches",
+          "https://yepposoonsoo.se/en/products/rom-nd-better-than-palette"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 10,
+      "brand": "CLIO",
+      "line": "Muse Master Palette • Royal",
+      "shade": "03 Beige One Step",
+      "name": "CLIO Muse Master Palette 03 Beige One Step (Royal Edition)",
+      "grade": "C",
+      "group": "eyes",
+      "finish": "Paleta • różne efekty",
+      "desc": "ONLYQ recommends for yellow-leaning Autumn Mute that dislikes gray. Light, neutral soft beige palette; a plausible adjacent-season eye option, not exact Autumn Light.",
+      "source": "https://www.youtube.com/watch?v=RlNaWplSF3w&lc=UgxcViecirYRQwSrMM14AaABAg",
+      "links": [
+        [
+          "Source",
+          "https://www.youtube.com/watch?v=RlNaWplSF3w&lc=UgxcViecirYRQwSrMM14AaABAg"
+        ],
+        [
+          "Additional source",
+          "https://www.youtube.com/watch?v=M6tL3Q-gBtU"
+        ],
+        [
+          "Product / swatches",
+          "https://www.diomi.pl/clio-paleta-muse-master-edycja-krolewska-7-2g-03-beige-one-step/"
+        ]
+      ],
+      "looks": [
+        6
+      ],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 74,
+      "brand": "BBIA",
+      "line": "Ready to Wear Eye Palette",
+      "shade": "01 Nude Blush",
+      "name": "BBIA Ready to Wear Eye Palette 01 Nude Blush",
+      "grade": "C",
+      "group": "eyes",
+      "finish": "Paleta • różne efekty",
+      "desc": "Analyst recommends for Spring Light when saturated peach/coral is overwhelming; iColor also tags Autumn Mute. Pale peach-beige base shades and rose-brown depth; prioritize the top row for an Autumn Light-style fresher eye.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Source",
+          "https://web.icolor.kr/fittem/1582?optionId=7995"
+        ],
+        [
+          "Product / swatches",
+          "https://www.yeppo.fi/en/products/bbia-ready-to-wear-eye-palette"
+        ]
+      ],
+      "source": "https://web.icolor.kr/fittem/1582?optionId=7995",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 75,
+      "brand": "BBIA",
+      "line": "Ready to Wear Eye Palette",
+      "shade": "07 Warm Beige (Respect Edition)",
+      "name": "BBIA Ready to Wear Eye Palette 07 Warm Beige (Respect Edition)",
+      "grade": "C",
+      "group": "eyes",
+      "finish": "Paleta • różne efekty",
+      "desc": "iColor classifies for Autumn Mute; light muted beige, rose-taupe and deeper soft browns. Avoid heavy dark shading around the lower eye.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Source",
+          "https://web.icolor.kr/fittem/1582?language=ko&optionId=17527"
+        ],
+        [
+          "Product / swatches",
+          "https://www.yesstyle.com/en/bbi-ready-to-wear-eye-palette-respect-edition-3-types-07-warm-beige/info.html/pid.1130033515"
+        ]
+      ],
+      "source": "https://web.icolor.kr/fittem/1582?language=ko&optionId=17527",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 76,
+      "brand": "BBIA",
+      "line": "Ready to Wear Eye Palette",
+      "shade": "03 Dry Flower",
+      "name": "BBIA Ready to Wear Eye Palette 03 Dry Flower",
+      "grade": "C",
+      "group": "eyes",
+      "finish": "Paleta • różne efekty",
+      "desc": "Analyst recommends Autumn Mute through Autumn Strong. Deeper, rosier/warmer than 07; lower priority for under-eye freshness.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Source",
+          "https://web.icolor.kr/ko/fittem/1582?language=ko&optionId=7997"
+        ],
+        [
+          "Product / swatches",
+          "https://www.yeppo.fi/en/products/bbia-ready-to-wear-eye-palette"
+        ]
+      ],
+      "source": "https://web.icolor.kr/ko/fittem/1582?language=ko&optionId=7997",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 77,
+      "brand": "3CE",
+      "line": "Multi Eye Color Palette",
+      "shade": "Dear Nude",
+      "name": "3CE Multi Eye Color Palette Dear Nude",
+      "grade": "C",
+      "group": "eyes",
+      "finish": "Paleta • mat",
+      "desc": "Soft Autumn / Light Spring explicitly recommended by a community seasonal guide, not a Korean 16-type endorsement. All-matte pale ivory, beige, muted peach and rosy brown. Good light eye candidate if the rosy tones do not accentuate shadows; Korean reviews are mixed on how much color shows up.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Season recommendation",
+          "https://www.reddit.com/r/AsianBeauty/comments/q9f4k7/"
+        ],
+        [
+          "Brand",
+          "https://www.3cecosmetics.com/all-products/eyes/eyeshadow/3ce-multi-eye-color-palette?variant=DEAR+NUDE"
+        ],
+        [
+          "Korean reviews",
+          "https://www.hwahae.co.kr/products/1939905"
+        ]
+      ],
+      "source": "https://www.reddit.com/r/AsianBeauty/comments/q9f4k7/",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 78,
+      "brand": "hince",
+      "line": "Single Eyeshadow",
+      "shade": "15 Allure In Motion (formerly New Depth Eye Shadow)",
+      "name": "hince Single Eyeshadow 15 Allure In Motion (formerly New Depth Eye Shadow)",
+      "grade": "C",
+      "group": "single",
+      "finish": "Puder / mat",
+      "desc": "Muted rose-beige, a soft neutral-to-cool dusty pink for subtle shading. Korean reviewers recommend it for Autumn Mute / neutral muted coloring; not an exact Autumn Light endorsement. Apply lightly if a deeper pink shadow emphasizes the under-eye area.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Source",
+          "https://www.glowpick.com/reviews/7581657"
+        ],
+        [
+          "Additional source",
+          "https://unpa.me/reviews/356839"
+        ],
+        [
+          "Product / swatches",
+          "https://global.oliveyoung.com/product/detail?prdtNo=GA250531156"
+        ]
+      ],
+      "source": "https://www.glowpick.com/reviews/7581657",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 79,
+      "brand": "LOVE LINER",
+      "line": "Liquid Eyeliner R5",
+      "shade": "Milk Brown",
+      "name": "LOVE LINER Liquid Eyeliner R5 Milk Brown",
+      "grade": "D",
+      "group": "liner",
+      "finish": "Płynny",
+      "desc": "Soft café-au-lait brown with a 0.1 mm fine flexible brush; compare with the separately available Mocha Greige if a cooler, grayer brown is needed. The R5 0.01 mm extra-fine brush is offered only in Black and Dark Brown, not Milk Brown.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Source",
+          "https://loveliner.jp/Liquid"
+        ],
+        [
+          "Product / swatches",
+          "https://www.loveliner.net/products/liquid-eyeliner"
+        ]
+      ],
+      "source": "https://loveliner.jp/Liquid",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 80,
+      "brand": "Maybelline",
+      "line": "New York Ultra Color by Hyper Sharp",
+      "shade": "Milk",
+      "name": "Maybelline New York Ultra Color by Hyper Sharp Milk",
+      "grade": "D",
+      "group": "liner",
+      "finish": "Płynny",
+      "desc": "Watsons Thailand shade Milk (product code 321596; retailer listing says 13.2 g). Advertised 0.01 mm ultra-fine brush / precision. The similarly named BR-8 Milk Brown in Japan and BR8 Milk Taupe in Hong Kong appear to be a regional counterpart; confirm exact code on the Thai package before treating them as identical. The Hong Kong official swatch is a muted beige-taupe rather than a saturated brown.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Source",
+          "https://www.watsons.co.th/en/maybelline-maybelline-ultra-color-eyeliner-milk/p/BP_321596"
+        ],
+        [
+          "Product / swatches",
+          "https://www.maybelline.com.hk/en-hk/all-products/eye-makeup/eyeliner/hyper-sharp-extreme-liner"
+        ],
+        [
+          "Japan BR-8 listing",
+          "https://www.make-up-solution.com/ec/pro/disp/1/6902395859376"
+        ]
+      ],
+      "source": "https://www.watsons.co.th/en/maybelline-maybelline-ultra-color-eyeliner-milk/p/BP_321596",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 81,
+      "brand": "Too Cool For School",
+      "line": "Artclass Smudging Edge Liner",
+      "shade": "04 Taupe Brown",
+      "name": "Too Cool For School Artclass Smudging Edge Liner 04 Taupe Brown",
+      "grade": "D",
+      "group": "pencil",
+      "finish": "Kredka",
+      "desc": "Manufacturer's swatch is a soft ash-brown with restrained warmth, intended for diffused definition. Promising alternative to black for a muted eye; use at upper lash roots/outer corner.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Product",
+          "https://www.hwahae.com/en/products/toocoolforschool-ArtClass-SMUDGING-EDGE-LINER-No-4-Taupe-Brown/2174599"
+        ],
+        [
+          "Brand swatch via retailer",
+          "https://www.dodoskin.com/products/too-cool-for-school-artclass-smudging-edge-liner-4-colors"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 82,
+      "brand": "Too Cool For School",
+      "line": "Artclass Smudging Under Liner",
+      "shade": "06 Dusk",
+      "name": "Too Cool For School Artclass Smudging Under Liner 06 Dusk",
+      "grade": "D",
+      "group": "pencil",
+      "finish": "Kredka",
+      "desc": "2 mm soft brown pencil with a blending brush; a restrained brown shadow, not brightening color. A candidate for small amounts at the outer lower lash line, not all around the eye.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Product",
+          "https://www.yesstyle.com/en/too-cool-for-school-artclass-smudging-under-liner-eye-liner-double/info.html/pid.1128672162"
+        ],
+        [
+          "Exact shade appearance",
+          "https://lipscosme.com/posts/6775042"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 83,
+      "brand": "NAMING.",
+      "line": "Perfectail Eye Designing Pencil Slim Liner",
+      "shade": "Greyish Mauve",
+      "name": "NAMING. Perfectail Eye Designing Pencil Slim Liner Greyish Mauve",
+      "grade": "D",
+      "group": "pencil",
+      "finish": "Kredka",
+      "desc": "Manufacturer chart shows a soft gray-brown with pink/mauve undertones; reviewers describe it as ranging from muted pink-beige/brown to mauve. Better as tiny eye-extension detail for Autumn Mute than broad shading for Autumn Light; gray-pink may emphasize under-eye shadows.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Product",
+          "https://www.yesstyle.com/en/naming-perfectail-eye-designing-pencil-slim-liner-6-colors-perfect/info.html/pid.1137202399"
+        ],
+        [
+          "Korean reviews",
+          "https://www.glowpick.com/products/183326/reviews?keywordId=19"
+        ]
+      ],
+      "source": "https://www.glowpick.com/products/183326/reviews?keywordId=19",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 84,
+      "brand": "ENTROPY",
+      "line": "Makeup Tough Brow Finisher",
+      "shade": "F2 Mocha Mousse (4090C)",
+      "name": "ENTROPY Makeup Tough Brow Finisher F2 Mocha Mousse (4090C)",
+      "grade": "D",
+      "group": "brow",
+      "finish": "Żel / pomada",
+      "desc": "Brand describes dark creamy warm mocha brown. Fits the warm-brown hair direction if applied sparingly; swatch against actual eyebrow hair (not scalp-hair depth). No exact subtype endorsement or guaranteed match.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Product / shade chart",
+          "https://global.oliveyoung.com/product/detail?prdtNo=GA250732313"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "functional"
+      ]
+    },
+    {
+      "id": 11,
+      "brand": "3CE",
+      "line": "Face Blush",
+      "shade": "Nude Peach",
+      "name": "3CE Face Blush Nude Peach",
+      "grade": "A",
+      "group": "powder",
+      "finish": "Puder",
+      "desc": "UIREH’s 16-type Light Earth video recommends this mixed with Clinique Cheek Pop Blush Pop. Strongest professional lead.",
+      "source": "https://www.youtube.com/watch?v=WYG--b3j5Yk",
+      "links": [
+        [
+          "Source",
+          "https://www.youtube.com/watch?v=WYG--b3j5Yk"
+        ],
+        [
+          "Product / swatches",
+          "https://www.3cecosmetics.com/all-products/cheeks/blush/3ce-face-blush?variant=Nude+Peach"
+        ]
+      ],
+      "looks": [
+        2
+      ],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 12,
+      "brand": "hince",
+      "line": "Half-Moon Cheek",
+      "shade": "01 Freckle",
+      "name": "hince Half-Moon Cheek 01 Freckle",
+      "grade": "A",
+      "group": "powder",
+      "finish": "Puder",
+      "desc": "Nude apricot; demo specifically targeted to Spring Light, Spring Soft and Autumn Light.",
+      "source": "https://www.youtube.com/watch?v=Hp55jrzhry8&t=891s",
+      "links": [
+        [
+          "Source",
+          "https://www.youtube.com/watch?v=Hp55jrzhry8&t=891s"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 13,
+      "brand": "espoir",
+      "line": "Real Cheek Up",
+      "shade": "05 Smiley Sand",
+      "name": "espoir Real Cheek Up 05 Smiley Sand",
+      "grade": "A",
+      "group": "powder",
+      "finish": "Puder",
+      "desc": "Pale olive reviewer explicitly recommends Light Spring to Autumn Light; nude coral. Older/discontinued or hard to find.",
+      "source": "https://www.hwahae.com/en/products/espoir-Real-Cheek-Up-No-5-Smiley-Sand/1908610",
+      "links": [
+        [
+          "Source",
+          "https://www.hwahae.com/en/products/espoir-Real-Cheek-Up-No-5-Smiley-Sand/1908610"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 14,
+      "brand": "Peripera",
+      "line": "Pure Blushed Sunshine Cheek",
+      "shade": "16 Acorn Beige",
+      "name": "Peripera Pure Blushed Sunshine Cheek 16 Acorn Beige",
+      "grade": "A",
+      "group": "powder",
+      "finish": "Puder",
+      "desc": "Reviewer explicitly prefers it for Autumn Light over Autumn Mute; light nude beige.",
+      "source": "https://www.hwahae.com/en/products/peripera-Fall-in-Acorn-Collection-Pure-Blushed-Sunshine-Cheek-16-ACORN-BEIGE/2010607/reviews?page=10",
+      "links": [
+        [
+          "Source",
+          "https://www.hwahae.com/en/products/peripera-Fall-in-Acorn-Collection-Pure-Blushed-Sunshine-Cheek-16-ACORN-BEIGE/2010607/reviews?page=10"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "light",
+        "mute"
+      ]
+    },
+    {
+      "id": 15,
+      "brand": "Laka",
+      "line": "Vital Sheer Blusher",
+      "shade": "Grina",
+      "name": "Laka Vital Sheer Blusher Grina",
+      "grade": "A",
+      "group": "powder",
+      "finish": "Puder",
+      "desc": "Light muted apricot; reviewer recommends Light Spring or Light Autumn. Older product; availability uncertain.",
+      "source": "https://www.glowpick.com/products/152487/reviews",
+      "links": [
+        [
+          "Source",
+          "https://www.glowpick.com/products/152487/reviews"
+        ]
+      ],
+      "looks": [],
+      "detail": true,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 16,
+      "brand": "Dasique",
+      "line": "Blending Mood Cheek",
+      "shade": "15 Rose Milk Tea",
+      "name": "Dasique Blending Mood Cheek 15 Rose Milk Tea",
+      "grade": "B",
+      "group": "powder",
+      "finish": "Puder",
+      "desc": "Fair, neutral-toned reviewer between Summer Cool and Autumn Light uses its lighter top row daily; gifted review.",
+      "source": "https://www.glowpick.com/products/174906/reviews",
+      "links": [
+        [
+          "Source",
+          "https://www.glowpick.com/products/174906/reviews"
+        ],
+        [
+          "Product / swatches",
+          "https://dasique.com/products/dasique-blending-mood-cheek-15-rose-milk-tea"
+        ]
+      ],
+      "looks": [
+        3
+      ],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 17,
+      "brand": "Dasique",
+      "line": "Blending Mood Cheek",
+      "shade": "09 Almond Vanilla",
+      "name": "Dasique Blending Mood Cheek 09 Almond Vanilla",
+      "grade": "C",
+      "group": "powder",
+      "finish": "Puder",
+      "desc": "Two Korean analysts recommend Spring Light–Autumn Mute overlap; top row lighter, bottom warmer/more muted.",
+      "source": "https://web.icolor.kr/fittem/739?from=similar_color&optionId=2910",
+      "links": [
+        [
+          "Source",
+          "https://web.icolor.kr/fittem/739?from=similar_color&optionId=2910"
+        ],
+        [
+          "Product / swatches",
+          "https://dasique.com/products/blending-mood-cheek-almond-vanilla"
+        ]
+      ],
+      "looks": [
+        1
+      ],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 18,
+      "brand": "Dasique",
+      "line": "Blending Mood Cheek",
+      "shade": "10 Muted Nuts",
+      "name": "Dasique Blending Mood Cheek 10 Muted Nuts",
+      "grade": "C",
+      "group": "powder",
+      "finish": "Puder",
+      "desc": "Analysts recommend Autumn Mute; swatches darker than promotional images.",
+      "source": "https://web.icolor.kr/fittem/739?optionId=17232",
+      "links": [
+        [
+          "Source",
+          "https://web.icolor.kr/fittem/739?optionId=17232"
+        ],
+        [
+          "Product / swatches",
+          "https://dasique.com/products/blending-mood-cheek-10-muted-nuts"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 85,
+      "brand": "3CE",
+      "line": "Face Blush",
+      "shade": "Rose Beige",
+      "name": "3CE Face Blush Rose Beige",
+      "grade": "C",
+      "group": "powder",
+      "finish": "Puder",
+      "desc": "Brand specifically assigns this muted sunset rose to Autumn Warm. Prefer over Kinda Shy for a muted autumn look; no exact subtype endorsement verified.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Source / product",
+          "https://www.3cecosmetics.com/all-products/cheeks/blush/3ce-face-blush?variant=Rose+Beige"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 86,
+      "brand": "beaube",
+      "line": "Mix Match Cheek Palette",
+      "shade": "05 Sand Beige",
+      "name": "beaube Mix Match Cheek Palette 05 Sand Beige",
+      "grade": "C",
+      "group": "powder",
+      "finish": "Puder / żel",
+      "desc": "Strong Autumn Mute lead: a Korean Hwahae reviewer explicitly calls it Autumn Mute, and an Autumn Warm creator also recommends it (supporter disclosure). Four soft beige/rose/nude shades: Sand (palest nude beige), Misty (rosy beige matte), Pleasure (muted nude apricot), Oat Lazy (subtle beige-brown). Two pressed + two jelly textures. Sand/Misty first for Autumn Light; Oat Lazy/Pleasure for the slightly deeper warm-muted look.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Autumn Mute reviews",
+          "https://www.hwahae.co.kr/products/2123002"
+        ],
+        [
+          "Autumn Warm creator",
+          "https://unpa.me/community/beautytip/104413109"
+        ],
+        [
+          "Product shade chart",
+          "https://www.ebay.com/itm/267068874412"
+        ]
+      ],
+      "source": "https://www.hwahae.co.kr/products/2123002",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 87,
+      "brand": "BBIA",
+      "line": "Last Blush",
+      "shade": "10 Juliet Rose (renewed)",
+      "name": "BBIA Last Blush 10 Juliet Rose (renewed)",
+      "grade": "D",
+      "group": "powder",
+      "finish": "Puder",
+      "desc": "Warm peach-beige powder blush in the 2025 renewal; lighter autumn candidate, no exact subtype endorsement verified.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Product / swatches",
+          "https://www.yeppo.fi/en/products/bbia-last-blush-1"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 88,
+      "brand": "3CE",
+      "line": "Face Blush",
+      "shade": "Kinda Shy",
+      "name": "3CE Face Blush Kinda Shy",
+      "grade": "D",
+      "group": "powder",
+      "finish": "Puder",
+      "desc": "Comparison only, low priority: brand classifies as Winter Cool (ashy pink), Korean reviewers also favor Summer Mute. Could be interesting if warm blush turns too orange, but may emphasize grayness; not an Autumn recommendation.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Brand shade guide",
+          "https://www.3cecosmetics.com/all-products/cheeks/blush/3ce-face-blush"
+        ],
+        [
+          "Reviews",
+          "https://www.hwahae.co.kr/products/2074138"
+        ]
+      ],
+      "source": "https://www.hwahae.co.kr/products/2074138",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 19,
+      "brand": "nuse",
+      "line": "Liquid Care Cheek",
+      "shade": "03 Pale Blossom",
+      "name": "nuse Liquid Care Cheek 03 Pale Blossom",
+      "grade": "A",
+      "group": "liquid",
+      "finish": "Płynny",
+      "desc": "Explicitly recommended for Autumn Light/Soft; pale soft pink, reviewer cautions it leans cool.",
+      "source": "https://www.hwahae.com/en/products/db/2048181/reviews?topic_id=209e826d-cddf-486b-9466-d5000f28fcff",
+      "links": [
+        [
+          "Source",
+          "https://www.hwahae.com/en/products/db/2048181/reviews?topic_id=209e826d-cddf-486b-9466-d5000f28fcff"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 20,
+      "brand": "Twinkle Pop",
+      "line": "Blur Mud Pot",
+      "shade": "02 Peach Scent",
+      "name": "Twinkle Pop Blur Mud Pot 02 Peach Scent",
+      "grade": "A",
+      "group": "liquid",
+      "finish": "Krem / żel",
+      "desc": "Autumn Light reviewer calls this a favorite; toasted peach-coral. Lip/cheek pot, creamy-mud finish, not a liquid.",
+      "source": "https://www.hwahae.com/en/products/TWINKLEPOP-Blur-Mud-Pot-02-PEACH-SCENT/2126566/reviews?skin_concerns=1",
+      "links": [
+        [
+          "Source",
+          "https://www.hwahae.com/en/products/TWINKLEPOP-Blur-Mud-Pot-02-PEACH-SCENT/2126566/reviews?skin_concerns=1"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 21,
+      "brand": "Dear Dahlia",
+      "line": "Petal Drop Liquid Blush",
+      "shade": "Lazy",
+      "name": "Dear Dahlia Petal Drop Liquid Blush Lazy",
+      "grade": "B",
+      "group": "liquid",
+      "finish": "Płynny",
+      "desc": "Creator recommends in Autumn Light Grayish/Soft roundup, if Barely is too pink. Warm muted beige; affiliate/gift disclosure.",
+      "source": "https://nitter.cf/sueinyourheart2/status/2126653018645082408",
+      "links": [
+        [
+          "Source",
+          "https://nitter.cf/sueinyourheart2/status/2126653018645082408"
+        ],
+        [
+          "Product / swatches",
+          "https://x.com/deardahlia_kr/status/1988177087619100743"
+        ]
+      ],
+      "looks": [],
+      "detail": true,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 22,
+      "brand": "nuse",
+      "line": "Liquid Care Cheek",
+      "shade": "01 Dazzle Ginger",
+      "name": "nuse Liquid Care Cheek 01 Dazzle Ginger",
+      "grade": "B",
+      "group": "liquid",
+      "finish": "Płynny",
+      "desc": "Warm peach-beige daily blush used by shade 21 Autumn Mute Light Grayish/Soft wearer.",
+      "source": "https://unpa.me/community/motd/71496230",
+      "links": [
+        [
+          "Source",
+          "https://unpa.me/community/motd/71496230"
+        ],
+        [
+          "Product / swatches",
+          "https://www.hebe.pl/nuse-roz-do-policzkow-w-plynie-01-dazzle-ginger-16-ml-77708573.html"
+        ]
+      ],
+      "looks": [
+        4
+      ],
+      "detail": false,
+      "tags": [
+        "light",
+        "mute"
+      ]
+    },
+    {
+      "id": 23,
+      "brand": "rom&nd",
+      "line": "Juicy Roll Cheek",
+      "shade": "04 Apricot Beige",
+      "name": "rom&nd Juicy Roll Cheek 04 Apricot Beige",
+      "grade": "B",
+      "group": "liquid",
+      "finish": "Błyszczący żel",
+      "desc": "Glossy gel-balm roller, not a true liquid. Endorsed in Light Grayish/Soft roundup.",
+      "source": "https://nitter.cf/sueinyourheart2/status/2126653018645082408",
+      "links": [
+        [
+          "Source",
+          "https://nitter.cf/sueinyourheart2/status/2126653018645082408"
+        ],
+        [
+          "Product / swatches",
+          "https://www.bodyland.pl/romnd-juicy-roll-cheek-roz-w-rollerze-04-apricot-beige-84g-p84748.html"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 24,
+      "brand": "Dear Dahlia",
+      "line": "Petal Drop Liquid Blush",
+      "shade": "Barely",
+      "name": "Dear Dahlia Petal Drop Liquid Blush Barely",
+      "grade": "C",
+      "group": "liquid",
+      "finish": "Płynny",
+      "desc": "Neutral pink-peach beige; reviewers recommend warm and soft tones broadly. Not exact Autumn Light.",
+      "source": "https://www.hwahae.com/en/products/Deirdalia-%E8%8A%B1%E7%93%A3%E6%B0%B4%E6%BB%B4%E6%B6%B2%E4%BD%93%E8%85%AE%E7%BA%A2-%E8%A3%B8%E8%89%B2/2063614/reviews?topic_id=2eaa6334-bf9e-431a-ac17-b4f0afc8b94c",
+      "links": [
+        [
+          "Source",
+          "https://www.hwahae.com/en/products/Deirdalia-%E8%8A%B1%E7%93%A3%E6%B0%B4%E6%BB%B4%E6%B6%B2%E4%BD%93%E8%85%AE%E7%BA%A2-%E8%A3%B8%E8%89%B2/2063614/reviews?topic_id=2eaa6334-bf9e-431a-ac17-b4f0afc8b94c"
+        ],
+        [
+          "Product / swatches",
+          "https://deardahlia.com/products/petal-drop-liquid-blush"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 25,
+      "brand": "FRESHIAN",
+      "line": "Egg-like Cream Blush",
+      "shade": "07 Milky Mocha",
+      "name": "FRESHIAN Egg-like Cream Blush 07 Milky Mocha",
+      "grade": "C",
+      "group": "liquid",
+      "finish": "Krem / żel",
+      "desc": "Cream-to-powder muted milky beige. Marketed for muted tones; ONLYQ recommends the shown Freshian blush broadly. Exact shade in video is probable, not independently read from label.",
+      "source": "https://www.youtube.com/shorts/4uL3pqQa2Kk",
+      "links": [
+        [
+          "Source",
+          "https://www.youtube.com/shorts/4uL3pqQa2Kk"
+        ],
+        [
+          "Additional source",
+          "https://www.about-color.com/makeupcolors/freshian-egg-like-cream-blush"
+        ],
+        [
+          "Product / swatches",
+          "https://www.yesstyle.com/pl/freshian-egg-like-cream/info.html/pid.1133479069"
+        ]
+      ],
+      "looks": [
+        5
+      ],
+      "detail": false,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 26,
+      "brand": "AMUSE",
+      "line": "Dew Serum Liquid Blush",
+      "shade": "S06 Oat Rose",
+      "name": "AMUSE Dew Serum Liquid Blush S06 Oat Rose",
+      "grade": "C",
+      "group": "liquid",
+      "finish": "Płynny",
+      "desc": "Soft rose-beige serum glow, pinker than S04 Oat Mocha. Korean community explicitly recommends for Summer Mute and Autumn Mute, not the exact Light subtype.",
+      "source": "https://unpa.me/en-US/community/beautytip/138636495",
+      "links": [
+        [
+          "Source",
+          "https://unpa.me/en-US/community/beautytip/138636495"
+        ],
+        [
+          "Product / swatches",
+          "https://global.oliveyoung.com/product/detail?prdtNo=GA260843144"
+        ]
+      ],
+      "looks": [
+        6
+      ],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 27,
+      "brand": "PRELUDE Dinto",
+      "line": "La Belle Rose Liquid Cheek",
+      "shade": "63 Madame Rose",
+      "name": "PRELUDE Dinto La Belle Rose Liquid Cheek 63 Madame Rose",
+      "grade": "C",
+      "group": "liquid",
+      "finish": "Płynny",
+      "desc": "Neutral dusty rose-beige; the brand chart places it deeper and slightly warmer than 61. Korean reviewer recommends Summer Mute and Autumn Mute. Sheer color; test lightly.",
+      "source": "https://unpa.me/community/autumnwarm/138989392",
+      "links": [
+        [
+          "Source",
+          "https://unpa.me/community/autumnwarm/138989392"
+        ],
+        [
+          "Product / swatches",
+          "https://ibspot.com/products/63-madame-rose-prelude-dinto-la-belle-rose-liquid-cheek-10ml"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 28,
+      "brand": "haming",
+      "line": "Jelly Air Cheek",
+      "shade": "04 Toffee Burn (Bun)",
+      "name": "haming Jelly Air Cheek 04 Toffee Burn (Toffee Bun)",
+      "grade": "C",
+      "group": "liquid",
+      "finish": "Krem / żel",
+      "desc": "Base blush in ONLYQ’s yellow-leaning Autumn Mute routine (avoids grayness). Muted warm neutral cream/jelly shade; Japanese distributor also recommends light/bright Spring. Adjacent, not exact Autumn Light.",
+      "source": "https://www.youtube.com/watch?v=RlNaWplSF3w&lc=UgxcViecirYRQwSrMM14AaABAg",
+      "links": [
+        [
+          "Source",
+          "https://www.youtube.com/watch?v=RlNaWplSF3w&lc=UgxcViecirYRQwSrMM14AaABAg"
+        ],
+        [
+          "Additional source",
+          "https://maruei-shouji.com/%E9%9F%93%E5%9B%BD%E7%99%BA%E3%82%B3%E3%82%B9%E3%83%A1%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E3%80%8C%E3%83%8F%E3%83%9F%E3%83%B3%E3%82%B0%EF%BC%88haming%EF%BC%89%E3%80%8D%E3%81%AE%E6%96%B0%E4%BD%9C/"
+        ],
+        [
+          "Product / swatches",
+          "https://haming.co.kr/product/%EC%A0%A4%EB%A6%AC-%EC%97%90%EC%96%B4-%EC%B9%98%ED%81%AC/17/"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 29,
+      "brand": "AGE20’s",
+      "line": "Velvet Haze Blusher",
+      "shade": "06 Rose Latte Brown",
+      "name": "AGE20’s Velvet Haze Blusher 06 Rose Latte Brown",
+      "grade": "C",
+      "group": "liquid",
+      "finish": "Płynny",
+      "desc": "Accent blush in ONLYQ’s yellow-leaning Autumn Mute routine. Muted rose-brown liquid; use lightly. Not the similarly named blush stick.",
+      "source": "https://www.youtube.com/watch?v=RlNaWplSF3w&lc=UgxcViecirYRQwSrMM14AaABAg",
+      "links": [
+        [
+          "Source",
+          "https://www.youtube.com/watch?v=RlNaWplSF3w&lc=UgxcViecirYRQwSrMM14AaABAg"
+        ],
+        [
+          "Additional source",
+          "https://www.hwahae.com/en/products/AGE20-s-Velvet-Haze-Blusher-06-ROSE-LATTE-BROWN/2143317"
+        ],
+        [
+          "Product / swatches",
+          "https://global.oliveyoung.com/product/detail?prdtNo=GA250631327"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 89,
+      "brand": "BBIA",
+      "line": "Ready to Wear Downy Cheek",
+      "shade": "10 Downy Choco",
+      "name": "BBIA Ready to Wear Downy Cheek 10 Downy Choco",
+      "grade": "C",
+      "group": "liquid",
+      "finish": "Krem / żel",
+      "desc": "Muted rose-beige cream blush, specifically recommended by Autumn Mute reviewers; first BBIA beige blush to swatch.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Source",
+          "https://www.glowpick.com/products/159450/reviews?keywordId=7"
+        ],
+        [
+          "Product / swatches",
+          "https://www.yeppo.fi/en/products/bbia-ready-to-wear-downy-cheek"
+        ]
+      ],
+      "source": "https://www.glowpick.com/products/159450/reviews?keywordId=7",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 90,
+      "brand": "BBIA",
+      "line": "Ready to Wear Downy Cheek",
+      "shade": "06 Downy Fig",
+      "name": "BBIA Ready to Wear Downy Cheek 06 Downy Fig",
+      "grade": "C",
+      "group": "liquid",
+      "finish": "Krem / żel",
+      "desc": "Warm peachy fig-beige; recommended and repurchased by Autumn Soft/Mute wearers.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Source",
+          "https://www.glowpick.com/products/159450/reviews?keywordId=7"
+        ],
+        [
+          "Product / swatches",
+          "https://www.yeppo.fi/en/products/bbia-ready-to-wear-downy-cheek"
+        ]
+      ],
+      "source": "https://www.glowpick.com/products/159450/reviews?keywordId=7",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 30,
+      "brand": "Dear Dahlia",
+      "line": "Petal Drop Liquid Blush",
+      "shade": "Flesh",
+      "name": "Dear Dahlia Petal Drop Liquid Blush Flesh",
+      "grade": "D",
+      "group": "liquid",
+      "finish": "Płynny",
+      "desc": "Natural muted peach from Mute Haze collection; brand marketed an autumnal color, not Autumn Light classification.",
+      "source": "https://www.cmn.co.kr/mobile/sub_view.asp?news_idx=45146",
+      "links": [
+        [
+          "Source",
+          "https://www.cmn.co.kr/mobile/sub_view.asp?news_idx=45146"
+        ],
+        [
+          "Product / swatches",
+          "https://deardahlia.com/products/petal-drop-liquid-blush"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 31,
+      "brand": "PRELUDE Dinto",
+      "line": "La Belle Rose Liquid Cheek",
+      "shade": "61 Baby Rose",
+      "name": "PRELUDE Dinto La Belle Rose Liquid Cheek 61 Baby Rose",
+      "grade": "D",
+      "group": "liquid",
+      "finish": "Płynny",
+      "desc": "Brand describes light neutral pale rose; its chart places this cooler and lighter than 63. Candidate if 63 feels too deep. No subtype endorsement verified.",
+      "source": "https://ibspot.com/products/61-baby-rose-prelude-dinto-la-belle-rose-liquid-cheek-10ml",
+      "links": [
+        [
+          "Source",
+          "https://ibspot.com/products/61-baby-rose-prelude-dinto-la-belle-rose-liquid-cheek-10ml"
+        ],
+        [
+          "Product / swatches",
+          "https://www.koreanfadmart.com/en/products/prelude-by-dinto-la-belle-rose-liquid-cheek-10ml"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 32,
+      "brand": "VIDIVICI",
+      "line": "Glow On Liquid Blush",
+      "shade": "G03 Bare Mocha",
+      "name": "VIDIVICI Glow On Liquid Blush G03 Bare Mocha",
+      "grade": "D",
+      "group": "liquid",
+      "finish": "Płynny",
+      "desc": "Confirmed shade on the ONLYQ video package; artist recommends for all tones. Sheer, dewy mocha-beige-pink; no Autumn Light-specific endorsement.",
+      "source": "https://www.youtube.com/shorts/4uL3pqQa2Kk",
+      "links": [
+        [
+          "Source",
+          "https://www.youtube.com/shorts/4uL3pqQa2Kk"
+        ],
+        [
+          "Additional source",
+          "https://global.oliveyoung.com/product/detail?prdtNo=GA260439489"
+        ],
+        [
+          "Product / swatches",
+          "https://www.stylekorean.com/product/glow-on-liquid-blush-03-bare-mocha/1791363229"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 91,
+      "brand": "BBIA",
+      "line": "Ready to Wear Downy Cheek",
+      "shade": "11 Downy Petal",
+      "name": "BBIA Ready to Wear Downy Cheek 11 Downy Petal",
+      "grade": "D",
+      "group": "liquid",
+      "finish": "Krem / żel",
+      "desc": "Brand chart shows a soft light peach-coral; candidate for light autumn, no exact subtype endorsement.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Product / swatches",
+          "https://global.oliveyoung.com/product/detail?prdtNo=GA220615251"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 92,
+      "brand": "BBIA",
+      "line": "Ready to Wear Downy Cheek",
+      "shade": "03 Downy Apricot",
+      "name": "BBIA Ready to Wear Downy Cheek 03 Downy Apricot",
+      "grade": "D",
+      "group": "liquid",
+      "finish": "Krem / żel",
+      "desc": "Light golden peach on the actual product chart, more yellow-orange than Choco or Fig. Compare if warmer shades suit the skin; no exact subtype endorsement.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Product / swatches",
+          "https://www.yeppo.fi/en/products/bbia-ready-to-wear-downy-cheek"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 93,
+      "brand": "BBIA",
+      "line": "Eye & Cheek Primer Balm",
+      "shade": "04 Innocent Balm",
+      "name": "BBIA Eye & Cheek Primer Balm 04 Innocent Balm",
+      "grade": "D",
+      "group": "liquid",
+      "finish": "Krem / żel",
+      "desc": "deep rose beige multi-use balm for eyes and cheeks, primer-like oil-based formula that sets. Use lightly around the eyes; no verified seasonal subtype endorsement.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Product / swatches",
+          "https://www.yesstyle.com/en/bbia-eye-cheek-primer-balm-7-colors-01-pure-balm/info.html/pid.1138006333"
+        ],
+        [
+          "Additional product source",
+          "https://www.roseroseshop.com/products/bbia-new-eye-cheek-primer-balm-5g"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 94,
+      "brand": "Heart Percent",
+      "line": "Dote On Mood Lip Pencil Slim",
+      "shade": "06 Rose Beige",
+      "name": "Heart Percent Dote On Mood Lip Pencil Slim 06 Rose Beige",
+      "grade": "C",
+      "group": "lipliner",
+      "finish": "Kredka",
+      "desc": "Warm rose-beige rather than orange; the slim retractable point is useful for targeted, natural overlining. Brand demonstrates this shade specifically for warm-toned overlining. Adjacent Soft Autumn listing for the same shade in the classic pencil, not a verified Autumn Light diagnosis.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Source",
+          "https://global.oliveyoung.com/product/detail?prdtNo=GA230619251"
+        ],
+        [
+          "Product / swatches",
+          "https://heartpercent.us/products/heart-percent-dote-on-mood-lip-pencil-slim-0-4g"
+        ],
+        [
+          "Adjacent color listing",
+          "https://www.mytonematch.com/colors/soft-autumn/lips"
+        ]
+      ],
+      "source": "https://global.oliveyoung.com/product/detail?prdtNo=GA230619251",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 95,
+      "brand": "Heart Percent",
+      "line": "Dote On Mood Lip Pencil Slim",
+      "shade": "01 Peach Beige",
+      "name": "Heart Percent Dote On Mood Lip Pencil Slim 01 Peach Beige",
+      "grade": "C",
+      "group": "lipliner",
+      "finish": "Kredka",
+      "desc": "Warm peach-beige for natural lip-edge definition. Same shade in the classic pencil is listed by iColor for Spring Light and Autumn Mute, among others. A reviewer describes very natural peach-coral overlining.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Source",
+          "https://web.icolor.kr/fittem/3436?optionId=15714"
+        ],
+        [
+          "Product / swatches",
+          "https://heartpercent.us/products/heart-percent-dote-on-mood-lip-pencil-slim-0-4g"
+        ]
+      ],
+      "source": "https://web.icolor.kr/fittem/3436?optionId=15714",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 96,
+      "brand": "rom&nd",
+      "line": "Lip Mate Pencil",
+      "shade": "03 Kaya Beige",
+      "name": "rom&nd Lip Mate Pencil 03 Kaya Beige",
+      "grade": "C",
+      "group": "lipliner",
+      "finish": "Kredka",
+      "desc": "Muted peach beige; marketed for natural overlining and includes a blending brush. Korean user reviews describe a subtle expanded lip outline; adjacent Soft Autumn color listing. Slightly more brown/peach than Rose Beige, so test whether it blends seamlessly.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Source",
+          "https://www.glowpick.com/products/165770/expression?expressionId=477"
+        ],
+        [
+          "Product / swatches",
+          "https://global.oliveyoung.com/product/detail?prdtNo=GA230619339"
+        ],
+        [
+          "Adjacent color listing",
+          "https://www.mytonematch.com/products/rom-nd-rom-nd-lip-mate-pencil-9-colors"
+        ]
+      ],
+      "source": "https://www.glowpick.com/products/165770/expression?expressionId=477",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 97,
+      "brand": "BBIA",
+      "line": "Nudy Lip Pencil",
+      "shade": "05 Nudy Fig",
+      "name": "BBIA Nudy Lip Pencil 05 Nudy Fig",
+      "grade": "C",
+      "group": "lipliner",
+      "finish": "Kredka",
+      "desc": "Dusty rosy nude used in a Korean Autumn Mute makeup routine. More pigment than 01; swatch against actual lip edge before using for overlining.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Source",
+          "https://www.youtube.com/watch?v=Xzjcem7zN3w"
+        ],
+        [
+          "Product / swatches",
+          "https://holiholic.com/collections/lip-pencil/products/nudy-lip-pencil"
+        ]
+      ],
+      "source": "https://www.youtube.com/watch?v=Xzjcem7zN3w",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 98,
+      "brand": "Heart Percent",
+      "line": "Dote On Mood Lip Pencil",
+      "shade": "20 Salmon Beige",
+      "name": "Heart Percent Dote On Mood Lip Pencil 20 Salmon Beige",
+      "grade": "C",
+      "group": "lipliner",
+      "finish": "Kredka",
+      "desc": "Soft salmon-peach beige intended to neutralize red/dark lip pigmentation; an Autumn Mute reviewer explicitly praises Salmon Beige in the Slim version for muted, warm, glossy lip looks. Classic shade 20 also comes in Slim; verify the format. More peachy than 06 Rose Beige. Not a verified 16-type Autumn Light endorsement.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Related Slim shade endorsement",
+          "https://unpa.me/reviews/304895"
+        ],
+        [
+          "Classic product",
+          "https://heartpercent.us/products/heart-percent-dote-on-mood-lip-pencil-retractable-lip-crayon-0-8g"
+        ],
+        [
+          "Brand exact shade",
+          "https://www.heartpercentthailand.com/product_info.php?products_id=54"
+        ]
+      ],
+      "source": "https://unpa.me/reviews/304895",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 99,
+      "brand": "CLIO",
+      "line": "Velvet Lip Pencil",
+      "shade": "08 Mood Shade (Toy Story collaboration)",
+      "name": "CLIO Velvet Lip Pencil 08 Mood Shade (Toy Story collaboration)",
+      "grade": "D",
+      "group": "lipliner",
+      "finish": "Kredka",
+      "desc": "Manufacturer swatch is a cool-leaning neutral taupe-brown shadow, much less rosy than 07 Fig Brick. Useful for a tiny diffuse shadow at the center below the lower lip or strategic edge definition; not the main all-around lip-border pencil, particularly on pale olive skin. No verified subtype endorsement.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Product / brand swatches",
+          "https://www.watsons.com.sg/clio-velvet-lip-pencil-set-08-mood-shade-1.45g/p/BP_92723"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 100,
+      "brand": "MAC",
+      "line": "Lip Pencil",
+      "shade": "Subculture",
+      "name": "MAC Lip Pencil Subculture",
+      "grade": "D",
+      "group": "lipliner",
+      "finish": "Kredka",
+      "desc": "Light muted pink-beige / nude rose option with a sharpenable point. Good candidate for precision if Korean blur pencils are too broad. Manufacturer describes the shade as an understated pink; no exact subtype endorsement verified.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Source",
+          "https://www.maccosmetics.com/products/lip-pencil?shade=Subculture"
+        ],
+        [
+          "Product / swatches",
+          "https://www.johnlewis.com/mac-lip-pencil/subculture/p4135151"
+        ]
+      ],
+      "source": "https://www.maccosmetics.com/products/lip-pencil?shade=Subculture",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 101,
+      "brand": "Dasique",
+      "line": "Mood Blur Lip Pencil",
+      "shade": "08 Over Pink",
+      "name": "Dasique Mood Blur Lip Pencil 08 Over Pink",
+      "grade": "D",
+      "group": "lipliner",
+      "finish": "Kredka",
+      "desc": "Muted rosy-pink base color shown on the brand shade chart; soft diffuse overlining, potentially stronger pigment than the natural lip edge. Compare with 02 Almond Coral for warmer peach-pink (01 Sand Beige is more beige and may look too pale or yellow).",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Source",
+          "https://www.yesstyle.com/en/dasique-mood-blur-lip-pencil-10-colors-10-mood-cocoa/info.html/pid.1124811081"
+        ],
+        [
+          "Product / swatches",
+          "https://www.prettybox.shop/hk/en/item/15915/dasique_mood_blur_lip_pencil_03_peach_cream_0.9g"
+        ]
+      ],
+      "source": "https://www.yesstyle.com/en/dasique-mood-blur-lip-pencil-10-colors-10-mood-cocoa/info.html/pid.1124811081",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 102,
+      "brand": "Heart Percent",
+      "line": "Dote On Mood Lip Pencil Slim",
+      "shade": "03 Oat Beige",
+      "name": "Heart Percent Dote On Mood Lip Pencil Slim 03 Oat Beige",
+      "grade": "D",
+      "group": "lipliner",
+      "finish": "Kredka",
+      "desc": "Gray-beige shading shade, not a natural rosy lip-border color. Optional tiny shadow underneath the center of the lower lip or along a narrow edge, not the primary pencil for enlarging the entire upper lip.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Source / swatches",
+          "https://heartpercent.us/products/heart-percent-dote-on-mood-lip-pencil-slim-0-4g"
+        ]
+      ],
+      "source": "https://heartpercent.us/products/heart-percent-dote-on-mood-lip-pencil-slim-0-4g",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 103,
+      "brand": "BBIA",
+      "line": "Nudy Lip Pencil",
+      "shade": "01 Nudy Beige",
+      "name": "BBIA Nudy Lip Pencil 01 Nudy Beige",
+      "grade": "D",
+      "group": "lipliner",
+      "finish": "Kredka",
+      "desc": "Light muted pink-beige on the brand lip chart, first BBIA pencil to test for natural overlining. No exact subtype endorsement verified.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Product / swatches",
+          "https://holiholic.com/collections/lip-pencil/products/nudy-lip-pencil"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 104,
+      "brand": "BBIA",
+      "line": "Nudy Lip Pencil",
+      "shade": "02 Nudy Salmon",
+      "name": "BBIA Nudy Lip Pencil 02 Nudy Salmon",
+      "grade": "D",
+      "group": "lipliner",
+      "finish": "Kredka",
+      "desc": "Warm neutral nude with more peach/salmon warmth and depth than 01. Candidate for correcting asymmetry if it matches the actual lip edge.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Product / swatches",
+          "https://holiholic.com/collections/lip-pencil/products/nudy-lip-pencil"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 105,
+      "brand": "BBIA",
+      "line": "Nudy Lip Pencil",
+      "shade": "07 Nudy Toffee",
+      "name": "BBIA Nudy Lip Pencil 07 Nudy Toffee",
+      "grade": "D",
+      "group": "lipliner",
+      "finish": "Kredka",
+      "desc": "More brown shading than a natural pink lip-border color; optional small shadow, not the first choice for filling both edges.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Product / swatches",
+          "https://holiholic.com/collections/lip-pencil/products/nudy-lip-pencil"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 33,
+      "brand": "Dasique",
+      "line": "Mood Glow Lipstick",
+      "shade": "01 Cream Sand",
+      "name": "Dasique Mood Glow Lipstick 01 Cream Sand",
+      "grade": "A",
+      "group": "lips",
+      "finish": "Kremowy połysk",
+      "desc": "Nude beige with a creamy glow, makeup artist explicitly recommends for Autumn Light–Autumn Soft.",
+      "source": "https://www.hemekolab.com/palette/43",
+      "links": [
+        [
+          "Source",
+          "https://www.hemekolab.com/palette/43"
+        ],
+        [
+          "Product / swatches",
+          "https://www.yesstyle.com/pl/dasique-mood-glow-lipstick/info.html/pid.1124811072"
+        ]
+      ],
+      "looks": [
+        2
+      ],
+      "detail": false,
+      "tags": [
+        "light",
+        "mute"
+      ]
+    },
+    {
+      "id": 34,
+      "brand": "Dasique",
+      "line": "Mood Glow Lipstick",
+      "shade": "04 Rosehip",
+      "name": "Dasique Mood Glow Lipstick 04 Rosehip",
+      "grade": "A",
+      "group": "lips",
+      "finish": "Kremowy połysk",
+      "desc": "Sheer rosy option from the same Autumn Light–Soft professional roundup.",
+      "source": "https://www.hemekolab.com/palette/43",
+      "links": [
+        [
+          "Source",
+          "https://www.hemekolab.com/palette/43"
+        ],
+        [
+          "Product / swatches",
+          "https://www.yesstyle.com/pl/dasique-mood-glow-lipstick/info.html/pid.1124811072"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 35,
+      "brand": "rom&nd",
+      "line": "Juicy Lasting Tint",
+      "shade": "23 Nucadamia",
+      "name": "rom&nd Juicy Lasting Tint 23 Nucadamia",
+      "grade": "A",
+      "group": "lips",
+      "finish": "Połysk",
+      "desc": "Original formula: glossy reddish-brown/nude. OPOPO explicitly recommends across Spring Soft, Autumn Light and Autumn Soft. Updated line renumbers it 02.",
+      "source": "https://opopocolor.co.kr/33/?bmode=view&idx=167185857",
+      "links": [
+        [
+          "Source",
+          "https://opopocolor.co.kr/33/?bmode=view&idx=167185857"
+        ],
+        [
+          "Product / swatches",
+          "https://www.rossmann.pl/Produkt/Tinty/Rom-nd-Juicy-Lasting-Tint-tint-do-ust-mocno-napigmentowany-nr-23-Nucadamia-5-5-g%2C2088374%2C20380"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "light",
+        "mute"
+      ]
+    },
+    {
+      "id": 36,
+      "brand": "MAC",
+      "line": "Lustreglass Sheer-Shine",
+      "shade": "540 Thanks, It’s MAC!",
+      "name": "MAC Lustreglass Sheer-Shine 540 Thanks, It’s MAC!",
+      "grade": "B",
+      "group": "lips",
+      "finish": "Połysk",
+      "desc": "Sheer taupe-pink nude with fine shimmer; Korean creator’s favorite for Autumn Light Grayish. Best MAC start.",
+      "source": "https://www.youtube.com/watch?v=Yh1-x_9g2Kg",
+      "links": [
+        [
+          "Source",
+          "https://www.youtube.com/watch?v=Yh1-x_9g2Kg"
+        ],
+        [
+          "Product / swatches",
+          "https://www.maccosmetics.pl/mac-trend/thanks-its-mac"
+        ]
+      ],
+      "looks": [
+        3
+      ],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 37,
+      "brand": "MAC",
+      "line": "MACximal Sleek Satin",
+      "shade": "825 Blankety",
+      "name": "MAC MACximal Sleek Satin 825 Blankety",
+      "grade": "B",
+      "group": "lips",
+      "finish": "Satyna",
+      "desc": "Pale beige-pink satin; Light Grayish creator recommends it as a base lip. Can look pale, test first.",
+      "source": "https://www.youtube.com/watch?v=Yh1-x_9g2Kg",
+      "links": [
+        [
+          "Source",
+          "https://www.youtube.com/watch?v=Yh1-x_9g2Kg"
+        ],
+        [
+          "Product / swatches",
+          "https://lyko.com/pl/mac-cosmetics/mac-macximal-sleek-satin-lipstick-blankety-35-g"
+        ]
+      ],
+      "looks": [
+        1
+      ],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 106,
+      "brand": "BBIA",
+      "line": "Over Glaze",
+      "shade": "06 Peanut Syrup (Peanut Sugar)",
+      "name": "BBIA Over Glaze 06 Peanut Syrup (Peanut Sugar)",
+      "grade": "B",
+      "group": "lips",
+      "finish": "Połysk",
+      "desc": "Sheer milky pink-beige; explicitly recommended for Autumn Mute Light Grayish by a Spring Soft wearer and recommended after an Autumn Mute personal color diagnosis. Best BBIA gloss starting point. Cooling/plumping, can feel sticky.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Source",
+          "https://web.icolor.kr/fittem/4329?language=ko&optionId=21411"
+        ],
+        [
+          "Additional source",
+          "https://unpa.me/community/autumnwarm/132809886"
+        ],
+        [
+          "Product / swatches",
+          "https://www.bbia.vn/san-pham/bbia-over-glaze/"
+        ]
+      ],
+      "source": "https://web.icolor.kr/fittem/4329?language=ko&optionId=21411",
+      "tags": [
+        "light",
+        "mute"
+      ]
+    },
+    {
+      "id": 38,
+      "brand": "IPKN",
+      "line": "Bubble Jam Gloss",
+      "shade": "01 Lychee Bun",
+      "name": "IPKN Bubble Jam Gloss 01 Lychee Bun",
+      "grade": "C",
+      "group": "lips",
+      "finish": "Połysk",
+      "desc": "Shiny lip topper in ONLYQ’s Autumn Mute routine for yellow undertones that dislike gray; reviewer describes light warm peach. No exact Autumn Light endorsement.",
+      "source": "https://www.youtube.com/watch?v=RlNaWplSF3w&lc=UgxcViecirYRQwSrMM14AaABAg",
+      "links": [
+        [
+          "Source",
+          "https://www.youtube.com/watch?v=RlNaWplSF3w&lc=UgxcViecirYRQwSrMM14AaABAg"
+        ],
+        [
+          "Additional source",
+          "https://www.hwahae.co.kr/products/%EC%9E%85%ED%81%B0-%EB%B2%84%EB%B8%94-%EC%9E%BC-%EA%B8%80%EB%A1%9C%EC%8A%A4-01-%EB%A6%AC%EC%B9%98%EB%B2%88/2141332"
+        ],
+        [
+          "Product / swatches",
+          "https://global.oliveyoung.com/product/detail?prdtNo=GA260137202"
+        ]
+      ],
+      "looks": [],
+      "detail": true,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 39,
+      "brand": "alternativestereo",
+      "line": "Lip Potion Sugar Glaze Tint",
+      "shade": "23 Choco Caramel Ball",
+      "name": "alternativestereo Lip Potion Sugar Glaze Tint 23 Choco Caramel Ball",
+      "grade": "C",
+      "group": "lips",
+      "finish": "Połysk",
+      "desc": "Glossy chocolate-brown accent used in the same ONLYQ routine; deeper than a typical light nude, use as a small accent.",
+      "source": "https://www.youtube.com/watch?v=RlNaWplSF3w&lc=UgxcViecirYRQwSrMM14AaABAg",
+      "links": [
+        [
+          "Source",
+          "https://www.youtube.com/watch?v=RlNaWplSF3w&lc=UgxcViecirYRQwSrMM14AaABAg"
+        ],
+        [
+          "Product / swatches",
+          "https://www.hwahae.com/en/products/alternativestereo-lip-potion-Sugar-Glaze-Tint-No-23-Choco-Caramel-Ball/2178528"
+        ]
+      ],
+      "looks": [
+        5
+      ],
+      "detail": false,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 40,
+      "brand": "Maybelline",
+      "line": "Super Stay Vinyl Ink",
+      "shade": "15 Peachy",
+      "name": "Maybelline Super Stay Vinyl Ink 15 Peachy",
+      "grade": "C",
+      "group": "lips",
+      "finish": "Połysk",
+      "desc": "Glossy peachy nude; directly praised by a fair, warm olive Soft Autumn user.",
+      "source": "https://www.reddit.com/r/OliveMUA/comments/1ej3wc2",
+      "links": [
+        [
+          "Source",
+          "https://www.reddit.com/r/OliveMUA/comments/1ej3wc2"
+        ],
+        [
+          "Product / swatches",
+          "https://www.superpharm.pl/maybelline-vinyl-ink-szminka-do-ust-15-peachy-162937"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 41,
+      "brand": "Maybelline",
+      "line": "Super Stay Vinyl Ink",
+      "shade": "100 Charmed",
+      "name": "Maybelline Super Stay Vinyl Ink 100 Charmed",
+      "grade": "C",
+      "group": "lips",
+      "finish": "Połysk",
+      "desc": "Glossy warmer and slightly brighter alternative to Cheeky, preferred by a Soft Autumn reviewer.",
+      "source": "https://www.reddit.com/r/SoftAutumn/comments/1ycu4gx/soft_summer_sister_coming_for_lip_recs_especially/",
+      "links": [
+        [
+          "Source",
+          "https://www.reddit.com/r/SoftAutumn/comments/1ycu4gx/soft_summer_sister_coming_for_lip_recs_especially/"
+        ],
+        [
+          "Product / swatches",
+          "https://www.hebe.pl/maybelline-new-york-pomadka-w-plynie-do-ust-100-charmed-42-ml-000000000000435955.html"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 42,
+      "brand": "Maybelline",
+      "line": "Super Stay Vinyl Ink",
+      "shade": "35 Cheeky",
+      "name": "Maybelline Super Stay Vinyl Ink 35 Cheeky",
+      "grade": "C",
+      "group": "lips",
+      "finish": "Połysk",
+      "desc": "Glossy muted pink nude; recommended by a light-to-medium Soft Autumn user who leans cool.",
+      "source": "https://www.reddit.com/r/drugstoreMUA/comments/1v9c2ym",
+      "links": [
+        [
+          "Source",
+          "https://www.reddit.com/r/drugstoreMUA/comments/1v9c2ym"
+        ],
+        [
+          "Product / swatches",
+          "https://www.hebe.pl/maybelline-new-york-pomadka-w-plynie-do-ust-35-cheeky-42-ml-000000000000420416.html"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 43,
+      "brand": "Maybelline",
+      "line": "Color Sensational The Creams",
+      "shade": "235 Warm Me Up",
+      "name": "Maybelline Color Sensational The Creams 235 Warm Me Up",
+      "grade": "C",
+      "group": "lips",
+      "finish": "Kremowy",
+      "desc": "Cream-finish dusty warm rose-brown, recommended for Soft Autumn; availability uncertain.",
+      "source": "https://www.reddit.com/r/coloranalysis/comments/1gjt6qo/",
+      "links": [
+        [
+          "Source",
+          "https://www.reddit.com/r/coloranalysis/comments/1gjt6qo/"
+        ],
+        [
+          "Product / swatches",
+          "https://www.maybelline.com/lip-makeup/lipstick/color-sensational-the-creams-cream-finish-lipstick-makeup?variant=Warm+Me+Up"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 44,
+      "brand": "Laka",
+      "line": "Devil Lip",
+      "shade": "805 Marron",
+      "name": "Laka Devil Lip 805 Marron",
+      "grade": "C",
+      "group": "lips",
+      "finish": "Połysk",
+      "desc": "Soft ash-brown with a sheer sheen; Laka’s PR recommends it for Spring and Autumn in a four-season system. Deeper than a light nude; try a thin layer. No exact Autumn Light endorsement.",
+      "source": "https://maquia.hpplus.jp/makeup/matome/115055/",
+      "links": [
+        [
+          "Source",
+          "https://maquia.hpplus.jp/makeup/matome/115055/"
+        ],
+        [
+          "Product / swatches",
+          "https://global.oliveyoung.com/product/detail?prdtNo=GA260237728"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 107,
+      "brand": "Laka",
+      "line": "Fruity Glam Tint",
+      "shade": "108 Salty",
+      "name": "Laka Fruity Glam Tint 108 Salty",
+      "grade": "C",
+      "group": "lips",
+      "finish": "Połysk",
+      "desc": "Glossy, muted brick-red / reddish brown; specifically recommended by Soft Autumn users and in a general Autumn Warm shade roundup, not exact Autumn Light. Deeper than a light nude; try a thin layer or a gradient.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Source",
+          "https://www.reddit.com/r/AsianBeauty/comments/1obnpzt"
+        ],
+        [
+          "Additional source",
+          "https://www.youtube.com/watch?v=55Ix6uvbDjs&t=278s"
+        ],
+        [
+          "Product / swatches",
+          "https://www.yesstyle.com/pl/laka-fruity-glam-tint-lip-tint-108-salty/info.html/pid.1112109817"
+        ]
+      ],
+      "source": "https://www.reddit.com/r/AsianBeauty/comments/1obnpzt",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 108,
+      "brand": "BBIA",
+      "line": "Over Glaze",
+      "shade": "13 Latte Syrup",
+      "name": "BBIA Over Glaze 13 Latte Syrup",
+      "grade": "C",
+      "group": "lips",
+      "finish": "Połysk",
+      "desc": "Warm milky coffee-brown with glossy finish; Korean reviewer recommends for nude Autumn Mute makeup.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Source",
+          "https://unpa.me/reviews/370317"
+        ],
+        [
+          "Product / swatches",
+          "https://www.bbia.vn/san-pham/bbia-over-glaze/"
+        ]
+      ],
+      "source": "https://unpa.me/reviews/370317",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 109,
+      "brand": "BBIA",
+      "line": "Over Glaze",
+      "shade": "25 Dolce Latte Syrup",
+      "name": "BBIA Over Glaze 25 Dolce Latte Syrup",
+      "grade": "C",
+      "group": "lips",
+      "finish": "Połysk",
+      "desc": "Neutral muted beige, used in a grayish Autumn Mute makeup tutorial. Exact manufacturer swatch not yet verified; not a direct Autumn Light recommendation.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Source",
+          "https://www.youtube.com/watch?v=BRUZoxW6LCM"
+        ],
+        [
+          "Product listing",
+          "https://beautyboxkorea.com/product/bbia-over-glaze-45g/81776/category/54/display/3/"
+        ]
+      ],
+      "source": "https://www.youtube.com/watch?v=BRUZoxW6LCM",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 110,
+      "brand": "BBIA",
+      "line": "Glow Tint",
+      "shade": "11 Nudy Bottle",
+      "name": "BBIA Glow Tint 11 Nudy Bottle",
+      "grade": "C",
+      "group": "lips",
+      "finish": "Połysk",
+      "desc": "Dusty pink-beige glossy tint recommended by a Summer Mute Light Grayish wearer with Autumn Mute secondary.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Source",
+          "https://www.hwahae.co.kr/products/2074463"
+        ],
+        [
+          "Product / swatches",
+          "https://www.yeppo.fi/en/products/bbia-glow-tint"
+        ]
+      ],
+      "source": "https://www.hwahae.co.kr/products/2074463",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 111,
+      "brand": "BBIA",
+      "line": "Glow Tint",
+      "shade": "19 Choco Bottle",
+      "name": "BBIA Glow Tint 19 Choco Bottle",
+      "grade": "C",
+      "group": "lips",
+      "finish": "Połysk",
+      "desc": "Muted rose-brown rather than dark chocolate, recommended for Autumn Mute; not shade 12 Coco.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Source",
+          "https://www.glowpick.com/products/174040/expression?expressionId=619"
+        ],
+        [
+          "Product / swatches",
+          "https://www.yeppo.fi/en/products/bbia-glow-tint"
+        ]
+      ],
+      "source": "https://www.glowpick.com/products/174040/expression?expressionId=619",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 112,
+      "brand": "BBIA",
+      "line": "Over Glaze",
+      "shade": "19 Vanilla Caramel",
+      "name": "BBIA Over Glaze 19 Vanilla Caramel",
+      "grade": "D",
+      "group": "lips",
+      "finish": "Połysk",
+      "desc": "Very pale creamy beige nude with more coverage than Peanut Syrup; possibly too pale on the natural lip. Product mentioned in a gifted grayish-mute nude roundup, but no exact subtype endorsement verified.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Product / swatches",
+          "https://www.bbia.vn/san-pham/bbia-over-glaze/"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 113,
+      "brand": "BBIA",
+      "line": "Over Glaze",
+      "shade": "20 Cream Caramel",
+      "name": "BBIA Over Glaze 20 Cream Caramel",
+      "grade": "D",
+      "group": "lips",
+      "finish": "Połysk",
+      "desc": "Milky pink nude, slightly rosier than Vanilla Caramel; manufacturer chart candidate for Autumn Light, not confirmed by an exact subtype recommendation.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Product / swatches",
+          "https://www.bbia.vn/san-pham/bbia-over-glaze/"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 114,
+      "brand": "BBIA",
+      "line": "Over Glaze",
+      "shade": "07 Walnut Syrup",
+      "name": "BBIA Over Glaze 07 Walnut Syrup",
+      "grade": "D",
+      "group": "lips",
+      "finish": "Połysk",
+      "desc": "Soft beige-brown; visibly deeper than Peanut Syrup in the brand chart, warm-muted direction. No exact subtype endorsement verified.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Product / swatches",
+          "https://www.bbia.vn/san-pham/bbia-over-glaze/"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 115,
+      "brand": "Prada",
+      "line": "Light Glowing Lipcolor / Glow Balm",
+      "shade": "U020 Rosso",
+      "name": "Prada Light Glowing Lipcolor / Glow Balm U020 Rosso",
+      "grade": "D",
+      "group": "lips",
+      "finish": "Połysk",
+      "desc": "Optional Autumn Mute accent only, not a first-choice nude or verified seasonal recommendation. Actual lip swatch is a translucent rosy brick-red with pearly glow; one thin layer may work for a more colorful look, but full buildup is too rich for a typical Autumn Light everyday palette. The brand's current US lineup omits U020, so availability may vary.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Exact shade swatches",
+          "https://www.elcorteingles.es/perfumeria/A200268594-brillo-de-labios-light-glowing-lipcolor-prada-beauty/"
+        ],
+        [
+          "Brand formula",
+          "https://www.prada-beauty.com/makeup/prada-light-glowing-lip-oil-stick/3614274178333.html"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 45,
+      "brand": "L’Oréal Paris",
+      "line": "Colour Riche Satin • Nudes of Worth",
+      "shade": "601 Worth It",
+      "name": "601 Worth It — Colour Riche Satin / Nudes of Worth",
+      "grade": "C",
+      "group": "colour",
+      "finish": "Satyna",
+      "desc": "Light-to-medium neutral pink nude; certified analyst calls it suitable for Soft Autumn as well as a lighter cool type. This is the satin alternative to a matte lip color.",
+      "source": "https://tealinspiration.com/lipstick-recommendations-by-color-season/",
+      "links": [
+        [
+          "Source",
+          "https://tealinspiration.com/lipstick-recommendations-by-color-season/"
+        ],
+        [
+          "Product / swatches",
+          "https://www.rossmann.pl/Produkt/Szminki-i-pomadki/LOreal-Paris-Color-Riche-Satin-pomadka-do-ust-nr-601-4-7-g%2C2075134%2C13013"
+        ]
+      ],
+      "looks": [
+        4
+      ],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 46,
+      "brand": "L’Oréal Paris",
+      "line": "Colour Riche Original Satin",
+      "shade": "800 Fairest Nude",
+      "name": "800 Fairest Nude — Colour Riche Original Satin",
+      "grade": "C",
+      "group": "colour",
+      "finish": "Satyna",
+      "desc": "Soft pale pink-beige; specifically recommended for pale olive skin. Soft Autumn recommendation also exists; not exact Autumn Light.",
+      "source": "https://www.thepaintedhinge.com/pale-olive-skin-get-to-know-your-hidden-natural-beauty/",
+      "links": [
+        [
+          "Source",
+          "https://www.thepaintedhinge.com/pale-olive-skin-get-to-know-your-hidden-natural-beauty/"
+        ],
+        [
+          "Additional source",
+          "https://personalcolorai.com/blog/soft-autumn-color-palette"
+        ],
+        [
+          "Product / swatches",
+          "https://pl.iherb.com/pr/l-or-al-colour-riche-lipstick-800-fairest-nude-0-13-oz-3-6-g/91826"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 47,
+      "brand": "L’Oréal Paris",
+      "line": "Colour Riche Les Nus Satin",
+      "shade": "181 Nu Intense",
+      "name": "181 Nu Intense — Colour Riche Les Nus Satin",
+      "grade": "C",
+      "group": "colour",
+      "finish": "Satyna",
+      "desc": "Muted peach/rose beige; recommended by a draped Autumn user as a lighter warm-muted lip.",
+      "source": "https://www.reddit.com/r/autumns/comments/1ejbvrh",
+      "links": [
+        [
+          "Source",
+          "https://www.reddit.com/r/autumns/comments/1ejbvrh"
+        ],
+        [
+          "Product / swatches",
+          "https://www.loreal-paris.co.uk/color-riche/les-nus-lipstick/181-intense"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 48,
+      "brand": "L’Oréal Paris",
+      "line": "Colour Riche Satin",
+      "shade": "236 Organza",
+      "name": "236 Organza — Colour Riche Satin",
+      "grade": "C",
+      "group": "colour",
+      "finish": "Satyna",
+      "desc": "Muted rose-beige; analyst recommends it for Soft Autumn. Has a noticeable sheen in swatches.",
+      "source": "https://www.houseofcolouranalysis.com.au/post/l-or%C3%A9al-color-riche-classic-satin-lipstick-a-colour-season-guide",
+      "links": [
+        [
+          "Source",
+          "https://www.houseofcolouranalysis.com.au/post/l-or%C3%A9al-color-riche-classic-satin-lipstick-a-colour-season-guide"
+        ],
+        [
+          "Product / swatches",
+          "https://www.lorealparisusa.com/makeup/lip-color/lipstick/colour-riche-lipcolour-organza"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 49,
+      "brand": "L’Oréal Paris",
+      "line": "Colour Riche Satin",
+      "shade": "635 Worth It Medium",
+      "name": "635 Worth It Medium — Colour Riche Satin",
+      "grade": "C",
+      "group": "colour",
+      "finish": "Satyna",
+      "desc": "Deeper neutral rosy nude, analyst recommends for Soft Autumn. Test it if 601 is too pale.",
+      "source": "https://www.houseofcolouranalysis.com.au/post/l-or%C3%A9al-color-riche-classic-satin-lipstick-a-colour-season-guide",
+      "links": [
+        [
+          "Source",
+          "https://www.houseofcolouranalysis.com.au/post/l-or%C3%A9al-color-riche-classic-satin-lipstick-a-colour-season-guide"
+        ],
+        [
+          "Product / swatches",
+          "https://www.lorealparisusa.com/makeup/lip-color/lipstick/colour-riche-lipcolour-worth-it-medium-635"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 50,
+      "brand": "L’Oréal Paris",
+      "line": "Colour Riche Satin",
+      "shade": "302 Bois de Rose",
+      "name": "302 Bois de Rose — Colour Riche Satin",
+      "grade": "C",
+      "group": "colour",
+      "finish": "Satyna",
+      "desc": "Analyst recommends for all Autumns; some brand descriptions lean cool. Lower priority for Light Autumn.",
+      "source": "https://www.houseofcolouranalysis.com.au/post/l-or%C3%A9al-color-riche-classic-satin-lipstick-a-colour-season-guide",
+      "links": [
+        [
+          "Source",
+          "https://www.houseofcolouranalysis.com.au/post/l-or%C3%A9al-color-riche-classic-satin-lipstick-a-colour-season-guide"
+        ]
+      ],
+      "looks": [],
+      "detail": true,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 51,
+      "brand": "L’Oréal Paris",
+      "line": "Colour Riche Satin",
+      "shade": "107 Seine Sunset",
+      "name": "107 Seine Sunset — Colour Riche Satin",
+      "grade": "C",
+      "group": "colour",
+      "finish": "Satyna",
+      "desc": "Recommended for Autumn generally, stronger than the light nudes. Consider for an accent lip.",
+      "source": "https://www.houseofcolouranalysis.com.au/post/l-or%C3%A9al-color-riche-classic-satin-lipstick-a-colour-season-guide",
+      "links": [
+        [
+          "Source",
+          "https://www.houseofcolouranalysis.com.au/post/l-or%C3%A9al-color-riche-classic-satin-lipstick-a-colour-season-guide"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 52,
+      "brand": "L’Oréal Paris",
+      "line": "Colour Riche Satin",
+      "shade": "108 Brune Cuivre",
+      "name": "108 Brune Cuivre — Colour Riche Satin",
+      "grade": "C",
+      "group": "colour",
+      "finish": "Satyna",
+      "desc": "Deeper copper-brown, all-Autumn label; lower priority if deeper shades overwhelm light coloring.",
+      "source": "https://www.houseofcolouranalysis.com.au/post/l-or%C3%A9al-color-riche-classic-satin-lipstick-a-colour-season-guide",
+      "links": [
+        [
+          "Source",
+          "https://www.houseofcolouranalysis.com.au/post/l-or%C3%A9al-color-riche-classic-satin-lipstick-a-colour-season-guide"
+        ]
+      ],
+      "looks": [],
+      "detail": true,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 53,
+      "brand": "L’Oréal Paris",
+      "line": "Colour Riche Satin",
+      "shade": "235 Nude",
+      "name": "235 Nude — Colour Riche Satin",
+      "grade": "C",
+      "group": "colour",
+      "finish": "Satyna",
+      "desc": "Analyst labels Light Spring/Light Summer, not Autumn; optional comparison on the skin rather than a confirmed match.",
+      "source": "https://www.houseofcolouranalysis.com.au/post/l-or%C3%A9al-color-riche-classic-satin-lipstick-a-colour-season-guide",
+      "links": [
+        [
+          "Source",
+          "https://www.houseofcolouranalysis.com.au/post/l-or%C3%A9al-color-riche-classic-satin-lipstick-a-colour-season-guide"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 54,
+      "brand": "L’Oréal Paris",
+      "line": "Plump Ambition Lip Oil",
+      "shade": "601 Worth It",
+      "name": "601 Worth It — Plump Ambition",
+      "grade": "C",
+      "group": "oil",
+      "finish": "Olejek / połysk",
+      "desc": "Soft rosy nude. A True/Soft Autumn wearer recommends it with Morphe Makeup Talk liner. Stronger external seasonal evidence than the other listed shades.",
+      "source": "https://www.reddit.com/r/autumns/comments/1qjxg4q/true_autumn_makeup_recommendations/",
+      "links": [
+        [
+          "Source",
+          "https://www.reddit.com/r/autumns/comments/1qjxg4q/true_autumn_makeup_recommendations/"
+        ],
+        [
+          "Additional source",
+          "https://www.lorealparis.co.in/plump-ambition/hyaluron-lip-oil-650-nude-macaron"
+        ],
+        [
+          "Product / swatches",
+          "https://www.loreal-paris.co.uk/paradise/plump-ambition-lip-oil/601-worth-it"
+        ]
+      ],
+      "looks": [
+        6
+      ],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 55,
+      "brand": "L’Oréal Paris",
+      "line": "Plump Ambition Lip Oil",
+      "shade": "641 Latte Glacé",
+      "name": "641 Latte Glacé — Plump Ambition",
+      "grade": "C",
+      "group": "oil",
+      "finish": "Olejek / połysk",
+      "desc": "Brand’s Spring-season suggestion; warm peachy nude in its swatches. Adjacent option, not verified Autumn Light.",
+      "source": "https://www.lorealparisusa.com/beauty-magazine/makeup/makeup-trends/color-analysis-for-makeup",
+      "links": [
+        [
+          "Source",
+          "https://www.lorealparisusa.com/beauty-magazine/makeup/makeup-trends/color-analysis-for-makeup"
+        ],
+        [
+          "Product / swatches",
+          "https://www.lorealparis.co.in/plump-ambition/hyaluron-lip-oil-641-latte-glace"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 56,
+      "brand": "L’Oréal Paris",
+      "line": "Plump Ambition Lip Oil",
+      "shade": "650 Nude Macaron",
+      "name": "650 Nude Macaron — Plump Ambition",
+      "grade": "D",
+      "group": "oil",
+      "finish": "Olejek / połysk",
+      "desc": "Brand describes a warm coral-leaning nude. Swatches look more peach-coral than 601. Promising for a warmer look, but potentially too orange on pale olive lips; no specific seasonal endorsement.",
+      "source": "https://www.lorealparis.co.in/plump-ambition/hyaluron-lip-oil-650-nude-macaron",
+      "links": [
+        [
+          "Source",
+          "https://www.lorealparis.co.in/plump-ambition/hyaluron-lip-oil-650-nude-macaron"
+        ],
+        [
+          "Product / swatches",
+          "https://www.hebe.pl/loreal-paris-olejek-do-ust-650-nude-macaron-5-ml-000000000000594904.html"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 57,
+      "brand": "L’Oréal Paris",
+      "line": "Plump Ambition Lip Oil",
+      "shade": "201 Milky Nu",
+      "name": "201 Milky Nu — Plump Ambition",
+      "grade": "D",
+      "group": "oil",
+      "finish": "Olejek / połysk",
+      "desc": "Very light, translucent milky nude; brings gloss rather than much pigment. Good to compare over lipstick, but no verified season recommendation. Can look pale depending on lip color.",
+      "source": "https://www.lorealparis.com.au/plump-ambition/hyaluronic-acid-lip-oil-crystal-clear-101",
+      "links": [
+        [
+          "Source",
+          "https://www.lorealparis.com.au/plump-ambition/hyaluronic-acid-lip-oil-crystal-clear-101"
+        ],
+        [
+          "Product / swatches",
+          "https://www.lorealparisusa.com/makeup/lip-color/lip-gloss/plump-ambition-hyaluron-lip-oil-milky-nu-201"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 64,
+      "brand": "MAC",
+      "line": "Powder Kiss Lipstick",
+      "shade": "314 Mull It Over",
+      "name": "MAC Powder Kiss Lipstick 314 Mull It Over",
+      "grade": "A",
+      "group": "matte",
+      "finish": "Mat",
+      "desc": "Muted peachy nude; directly recommended during an Autumn Light wearer’s personal color analysis. Matte, so exclude from main shortlist.",
+      "source": "https://www.hwahae.com/en/products/MAC-POWDER-KISS-LIPSTICK-MULL-IT-OVER/1893140/reviews?age_group=30&page=5",
+      "links": [
+        [
+          "Source",
+          "https://www.hwahae.com/en/products/MAC-POWDER-KISS-LIPSTICK-MULL-IT-OVER/1893140/reviews?age_group=30&page=5"
+        ],
+        [
+          "Product / swatches",
+          "https://www.maccosmetics.pl/product/powder-kiss-lipstick?shade=Mull_It_Over"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 65,
+      "brand": "colorgram",
+      "line": "Nude Blur Tint",
+      "shade": "03 Lovely Fig / Figbly",
+      "name": "colorgram Nude Blur Tint 03 Lovely Fig / Figbly",
+      "grade": "A",
+      "group": "matte",
+      "finish": "Mat",
+      "desc": "Analyst recommendation for Autumn Light; powdery/blurring matte tint.",
+      "source": "https://opopocolor.co.kr/33/?bmode=view&idx=141220229",
+      "links": [
+        [
+          "Source",
+          "https://opopocolor.co.kr/33/?bmode=view&idx=141220229"
+        ],
+        [
+          "Product / swatches",
+          "https://www.hebe.pl/colorgram-tint-do-ust-pudrowo-matowy-03-lovely-fig-5-g-80380934.html"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 66,
+      "brand": "hince",
+      "line": "Mood Enhancer Matte",
+      "shade": "Bare Essential",
+      "name": "hince Mood Enhancer Matte Bare Essential",
+      "grade": "A",
+      "group": "matte",
+      "finish": "Mat",
+      "desc": "Direct OPOPO consultation recommendation; matte finish.",
+      "source": "https://opopocolor.co.kr/33/?bmode=view&idx=141220229",
+      "links": [
+        [
+          "Source",
+          "https://opopocolor.co.kr/33/?bmode=view&idx=141220229"
+        ],
+        [
+          "Product / swatches",
+          "https://global.oliveyoung.com/product/detail?prdtNo=GA210004853"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": 58,
+      "brand": "Maybelline",
+      "line": "Super Stay Teddy Tint",
+      "shade": "25 Baby Tee",
+      "name": "Maybelline Super Stay Teddy Tint 25 Baby Tee",
+      "grade": "C",
+      "group": "matte",
+      "finish": "Mat",
+      "desc": "Warm-neutral peach nude, explicitly recommended for the Light Spring–Soft Autumn overlap. Best color candidate in this matte line.",
+      "source": "https://www.shopltk.com/explore/Liana_Choi/posts/f9d056a7-8fac-11f0-a761-0242ac11000e",
+      "links": [
+        [
+          "Source",
+          "https://www.shopltk.com/explore/Liana_Choi/posts/f9d056a7-8fac-11f0-a761-0242ac11000e"
+        ],
+        [
+          "Product / swatches",
+          "https://www.rossmann.pl/Produkt/Tinty/Maybelline-New-York-Maybelline-Super-Stay-Teddy-Tint-tint-do-ust-w-plynie-nr-25-Baby-Tee-5-ml%2C2100330%2C20380"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 59,
+      "brand": "Maybelline",
+      "line": "Super Stay Teddy Tint",
+      "shade": "15 Skinny Dip",
+      "name": "Maybelline Super Stay Teddy Tint 15 Skinny Dip",
+      "grade": "C",
+      "group": "matte",
+      "finish": "Mat",
+      "desc": "Muted neutral nude, recommended for Autumn generally and Soft Summer; matte.",
+      "source": "https://www.shopltk.com/explore/Liana_Choi/posts/f9d056a7-8fac-11f0-a761-0242ac11000e",
+      "links": [
+        [
+          "Source",
+          "https://www.shopltk.com/explore/Liana_Choi/posts/f9d056a7-8fac-11f0-a761-0242ac11000e"
+        ],
+        [
+          "Product / swatches",
+          "https://www.flaconi.pl/makijaz/maybelline/super-stay/maybelline-super-stay-teddy-tint-szminka.html?variant=90016878-0035731"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 60,
+      "brand": "Maybelline",
+      "line": "Super Stay Teddy Tint",
+      "shade": "30 Coquettish",
+      "name": "Maybelline Super Stay Teddy Tint 30 Coquettish",
+      "grade": "C",
+      "group": "matte",
+      "finish": "Mat",
+      "desc": "Muted apple red, Spring/Autumn accent. More colorful than ideal daily nude.",
+      "source": "https://www.shopltk.com/explore/Liana_Choi/posts/f9d056a7-8fac-11f0-a761-0242ac11000e",
+      "links": [
+        [
+          "Source",
+          "https://www.shopltk.com/explore/Liana_Choi/posts/f9d056a7-8fac-11f0-a761-0242ac11000e"
+        ],
+        [
+          "Product / swatches",
+          "https://www.rossmann.pl/Produkt/Tinty/Maybelline-New-York-Maybelline-Super-Stay-Teddy-Tint-tint-do-ust-w-plynie-nr-30-Coquettish-5-ml%2C2096370%2C20380"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 61,
+      "brand": "Maybelline",
+      "line": "Super Stay Teddy Tint",
+      "shade": "80 Keep It Cozy",
+      "name": "Maybelline Super Stay Teddy Tint 80 Keep It Cozy",
+      "grade": "C",
+      "group": "matte",
+      "finish": "Mat",
+      "desc": "Muted brick brown; broader Autumn recommendation, deeper. Regional shade.",
+      "source": "https://www.shopltk.com/explore/Liana_Choi/posts/f9d056a7-8fac-11f0-a761-0242ac11000e",
+      "links": [
+        [
+          "Source",
+          "https://www.shopltk.com/explore/Liana_Choi/posts/f9d056a7-8fac-11f0-a761-0242ac11000e"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 67,
+      "brand": "L’Oréal Paris",
+      "line": "Colour Riche (Intense Volume Matte na zdjęciu)",
+      "shade": "601 Worth It • mat",
+      "name": "L’Oréal Colour Riche 601 Worth It — matte variant",
+      "grade": "C",
+      "group": "matte",
+      "finish": "Mat",
+      "desc": "Pale Soft Autumn reviewer recommended a matte Worth It. Choose 601 Satin instead. Exact matte subline was not specified by reviewer.",
+      "source": "https://www.reddit.com/r/SoftAutumn/comments/1nbmt6p",
+      "links": [
+        [
+          "Source",
+          "https://www.reddit.com/r/SoftAutumn/comments/1nbmt6p"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 68,
+      "brand": "WAKEMAKE",
+      "line": "Water Blurring Layer Tint",
+      "shade": "01 Peach Warmth",
+      "name": "WAKEMAKE Water Blurring Layer Tint 01 Peach Warmth",
+      "grade": "C",
+      "group": "matte",
+      "finish": "Mat",
+      "desc": "Lip base in ONLYQ’s yellow-leaning Autumn Mute routine. Dries soft matte, not the preferred finish; can be topped with gloss.",
+      "source": "https://www.youtube.com/watch?v=RlNaWplSF3w&lc=UgxcViecirYRQwSrMM14AaABAg",
+      "links": [
+        [
+          "Source",
+          "https://www.youtube.com/watch?v=RlNaWplSF3w&lc=UgxcViecirYRQwSrMM14AaABAg"
+        ],
+        [
+          "Product / swatches",
+          "https://www.yesstyle.com/en/wakemake-water-blurring-layer-tint-10-colors-01-peach-warmth/info.html/pid.1137322906"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": 62,
+      "brand": "Maybelline",
+      "line": "Super Stay Teddy Tint",
+      "shade": "85 Soft Era / 95 Buffed Out",
+      "name": "Maybelline Super Stay Teddy Tint 85 Soft Era / 95 Buffed Out",
+      "grade": "D",
+      "group": "matte",
+      "finish": "Mat",
+      "desc": "Brand describes both as fair-skin options; no seasonal recommendation verified. Regional shades, still matte.",
+      "source": "https://www.maybelline.com/lip-makeup/lipstick/superstay-teddy-tint-liquid-lip-tint?variant=Baby-Tee",
+      "links": [
+        [
+          "Source",
+          "https://www.maybelline.com/lip-makeup/lipstick/superstay-teddy-tint-liquid-lip-tint?variant=Baby-Tee"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 63,
+      "brand": "Maybelline",
+      "line": "Super Stay Teddy Tint",
+      "shade": "10 Current Mood / 40 Petalcore / 50 Wild at Heart",
+      "name": "Teddy Tint other local shades: 10 Current Mood, 40 Petalcore, 50 Wild at Heart",
+      "grade": "D",
+      "group": "matte",
+      "finish": "Mat",
+      "desc": "Brand Poland lists these with Baby Tee/Coquettish; brighter or deeper color directions, no verified subtype endorsement.",
+      "source": "https://www.maybelline.pl/makijaz-ust/szminki/super-stay-teddy-tint",
+      "links": [
+        [
+          "Source",
+          "https://www.maybelline.pl/makijaz-ust/szminki/super-stay-teddy-tint"
+        ]
+      ],
+      "looks": [],
+      "detail": true,
+      "tags": [
+        "candidate"
+      ]
+    },
+    {
+      "id": 69,
+      "brand": "GIVERNY",
+      "line": "Dewy Glassy Cushion",
+      "shade": "21NW Light Beige",
+      "name": "GIVERNY Dewy Glassy Cushion 21NW Light Beige",
+      "grade": "A",
+      "group": "base",
+      "finish": "Cushion",
+      "desc": "Autumn Light reviewer endorsement. Candidate to swatch; 21NW is not a guaranteed match to pale olive skin.",
+      "source": "https://www.hwahae.com/en/products/GIVERNY-Dewy-Glassy-Cushion-SPF50PLUS-PAPLUS-PLUS-PLUS-21NW-LIGHT-BEIGE/2114453/reviews?page=4",
+      "links": [
+        [
+          "Source",
+          "https://www.hwahae.com/en/products/GIVERNY-Dewy-Glassy-Cushion-SPF50PLUS-PAPLUS-PLUS-PLUS-21NW-LIGHT-BEIGE/2114453/reviews?page=4"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "light",
+        "functional"
+      ]
+    },
+    {
+      "id": 70,
+      "brand": "espoir",
+      "line": "Pro Tailor Be Natural Cushion",
+      "shade": "Ivory (21)",
+      "name": "espoir Pro Tailor Be Natural Cushion Ivory (21)",
+      "grade": "B",
+      "group": "base",
+      "finish": "Cushion",
+      "desc": "Daily product of an Autumn Mute Light Grayish/Soft shade-21 wearer. Confirm exact undertone and depth.",
+      "source": "https://unpa.me/community/motd/71496230",
+      "links": [
+        [
+          "Source",
+          "https://unpa.me/community/motd/71496230"
+        ],
+        [
+          "Product / swatches",
+          "https://www.espoir.com/ko/shop/shop_prd_view.do?i_sFlagSearch=Y&i_sProductcd=125106480"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "light",
+        "mute",
+        "functional"
+      ]
+    },
+    {
+      "id": 71,
+      "brand": "ETUDE",
+      "line": "Double Lasting Artist Concealer Palette",
+      "shade": "02",
+      "name": "ETUDE Double Lasting Artist Concealer Palette 02",
+      "grade": "B",
+      "group": "base",
+      "finish": "Krem / puder",
+      "desc": "Same reviewer: peach-pink corrector, beige creams and powder. Fair/medium palette, choose corrector by actual shadow/discoloration.",
+      "source": "https://unpa.me/community/motd/71496230",
+      "links": [
+        [
+          "Source",
+          "https://unpa.me/community/motd/71496230"
+        ],
+        [
+          "Product / swatches",
+          "https://www.lamourlife.com/products/etude-double-lasting-artist-concealer-palette-5-3-g"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "light",
+        "functional"
+      ]
+    },
+    {
+      "id": 72,
+      "brand": "I’M MEME",
+      "line": "I’m Multi Stick Shading",
+      "shade": "002 Cool Bronzer",
+      "name": "I’M MEME I’m Multi Stick Shading 002 Cool Bronzer",
+      "grade": "B",
+      "group": "base",
+      "finish": "Sztyft",
+      "desc": "Ash-brown shading; worn in the same Light Grayish/Soft daily routine. Not an exact Light Autumn endorsement.",
+      "source": "https://unpa.me/community/motd/71496230",
+      "links": [
+        [
+          "Source",
+          "https://unpa.me/community/motd/71496230"
+        ],
+        [
+          "Product / swatches",
+          "https://www.rossmann.pl/Produkt/Bronzery/Im-Meme-Im-Multi-Stick-Shading-bronzer-do-twarzy-w-sztyfcie-nr-002-Cool-Bronzer-6-7-g%2C2131720%2C12009"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "light",
+        "functional"
+      ]
+    },
+    {
+      "id": 73,
+      "brand": "I’M MEME",
+      "line": "I’m Multi Stick Highlighter",
+      "shade": "001 Champagne Gold",
+      "name": "I’M MEME I’m Multi Stick Highlighter 001 Champagne Gold",
+      "grade": "B",
+      "group": "base",
+      "finish": "Rozświetlenie",
+      "desc": "Champagne pink-beige shimmer; adjacent subtype daily routine. Try a subtle layer.",
+      "source": "https://unpa.me/community/motd/71496230",
+      "links": [
+        [
+          "Source",
+          "https://unpa.me/community/motd/71496230"
+        ],
+        [
+          "Product / swatches",
+          "https://www.rossmann.pl/Produkt/Rozswietlacze/Im-Meme-Im-Multi-Stick-Highlighter-rozswietlacz-do-twarzy-i-ciala-w-sztyfcie-nr-001-Champagne-Go%2C2131722%2C12008"
+        ]
+      ],
+      "looks": [],
+      "detail": false,
+      "tags": [
+        "light",
+        "functional"
+      ]
+    },
+    {
+      "id": 116,
+      "brand": "BBIA",
+      "line": "Last Blush Contour",
+      "shade": "09 Macadamia Blossom (original; also numbered 03 in shading-only range)",
+      "name": "BBIA Last Blush Contour 09 Macadamia Blossom (original; also numbered 03 in shading-only range)",
+      "grade": "C",
+      "group": "base",
+      "finish": "Puder",
+      "desc": "Very light muted warm-gray shading, specifically recommended by a pale grayish Autumn Mute Soft/Dull wearer (17–21). First powder to test for pale olive / grayish warm skin. Original shade may be hard to find; do not assume any renewed shade is identical.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Source",
+          "https://www.glowpick.com/products/89222/reviews"
+        ],
+        [
+          "Product / swatches",
+          "https://lyko.com/pl/bbia/bbia-last-blush-09-macadamia-blossom"
+        ]
+      ],
+      "source": "https://www.glowpick.com/products/89222/reviews",
+      "tags": [
+        "mute",
+        "functional"
+      ]
+    },
+    {
+      "id": 118,
+      "brand": "BBIA",
+      "line": "Last Blush",
+      "shade": "13 Toffee (renewed; original 10 Cashew Nut Blossom)",
+      "name": "BBIA Last Blush 13 Toffee (renewed; original 10 Cashew Nut Blossom)",
+      "grade": "C",
+      "group": "base",
+      "finish": "Puder",
+      "desc": "Light cool gray-brown/taupe. Original Cashew endorsed by fair cool-toned wearers for subtle contour; renewed shade visually midway between 12 Grayish and 14 Cappuccino. Strong alternative for pale olive if beige shadows turn orange; no exact Autumn Light endorsement.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Original shade review",
+          "https://www.reddit.com/r/PanPorn/comments/10mbwt2"
+        ],
+        [
+          "Product / swatches",
+          "https://www.yeppo.fi/en/products/bbia-last-blush-1"
+        ]
+      ],
+      "source": "https://www.reddit.com/r/PanPorn/comments/10mbwt2",
+      "tags": [
+        "functional"
+      ]
+    },
+    {
+      "id": 117,
+      "brand": "BBIA",
+      "line": "Last Blush",
+      "shade": "14 Cappuccino (renewed; original 08 Peanut Blossom)",
+      "name": "BBIA Last Blush 14 Cappuccino (renewed; original 08 Peanut Blossom)",
+      "grade": "D",
+      "group": "base",
+      "finish": "Puder",
+      "desc": "Neutral brown-beige contour; deeper and warmer on the new shade chart than 13 Toffee/12 Grayish. The original Peanut shade was deeper than Macadamia and praised by a pale user for jaw shading. Confirm the new formula by swatch; do not assume identical.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Product / swatches",
+          "https://www.yeppo.fi/en/products/bbia-last-blush-1"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "functional"
+      ]
+    },
+    {
+      "id": 119,
+      "brand": "BBIA",
+      "line": "Last Blush",
+      "shade": "12 Grayish (renewed; original 11 Pistachio Blossom)",
+      "name": "BBIA Last Blush 12 Grayish (renewed; original 11 Pistachio Blossom)",
+      "grade": "D",
+      "group": "base",
+      "finish": "Puder",
+      "desc": "Coolest and palest gray-beige in the renewed shade chart. Useful for faint shadows if warm brown looks orange; could look chalky or gray if overapplied. No exact Autumn subtype endorsement verified.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Product / swatches",
+          "https://www.yeppo.fi/en/products/bbia-last-blush-1"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "functional"
+      ]
+    },
+    {
+      "id": 120,
+      "brand": "BBIA",
+      "line": "Last Blush",
+      "shade": "15 Cinnamon Rose (renewed)",
+      "name": "BBIA Last Blush 15 Cinnamon Rose (renewed)",
+      "grade": "D",
+      "group": "base",
+      "finish": "Puder",
+      "desc": "Warmest, deepest and more reddish-brown on brand chart; lower priority for a pale olive natural shadow, better for warmth than precise contour.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Product / swatches",
+          "https://www.yeppo.fi/en/products/bbia-last-blush-1"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "functional"
+      ]
+    },
+    {
+      "id": 121,
+      "brand": "BBIA",
+      "line": "Last Blush Contour",
+      "shade": "07 Almond Blossom (original range)",
+      "name": "BBIA Last Blush Contour 07 Almond Blossom (original range)",
+      "grade": "D",
+      "group": "base",
+      "finish": "Puder",
+      "desc": "Warmer, more orange-brown swatch compared with 09 Macadamia or 10 Cashew. Lower priority; may suit a warmer bronzed look rather than subtle shadow. No confirmed new shade equivalent.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Product / swatches",
+          "https://www.yepposoonsoo.com/products/bbia-last-blush"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "functional"
+      ]
+    },
+    {
+      "id": 122,
+      "brand": "BBIA",
+      "line": "Last Contour Stick",
+      "shade": "01 Warm Detail (AI Edition)",
+      "name": "BBIA Last Contour Stick 01 Warm Detail (AI Edition)",
+      "grade": "D",
+      "group": "base",
+      "finish": "Sztyft",
+      "desc": "Dual-ended creamy contour and champagne-beige pearly highlighter. Manufacturer pictures show a muted warm beige-brown; use tiny blended amounts for natural nose or cheek shading. Prefer if cool contour looks too gray, and if champagne highlight flatters the eye. No exact subtype endorsement verified.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Product / swatches",
+          "https://www.yeppo.fi/en/products/bbia-last-contour-stick"
+        ],
+        [
+          "Additional source",
+          "https://global.oliveyoung.com/product/detail?prdtNo=GA240523852"
+        ]
+      ],
+      "source": "https://global.oliveyoung.com/product/detail?prdtNo=GA240523852",
+      "tags": [
+        "functional"
+      ]
+    },
+    {
+      "id": 123,
+      "brand": "BBIA",
+      "line": "Last Contour Stick",
+      "shade": "02 Cool Detail (AI Edition)",
+      "name": "BBIA Last Contour Stick 02 Cool Detail (AI Edition)",
+      "grade": "D",
+      "group": "base",
+      "finish": "Sztyft",
+      "desc": "Dual-ended cool gray-brown contour and cool pink pearly highlighter; actual swatches more taupe than 01. Consider if 01 looks too golden/reddish. Not a verified Autumn Light recommendation; highlight may be too icy for warm-muted coloring.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Product / swatches",
+          "https://www.yeppo.fi/en/products/bbia-last-contour-stick"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "functional"
+      ]
+    },
+    {
+      "id": 124,
+      "brand": "Portré",
+      "line": "Water Fit Skin Tint",
+      "shade": "Ivory",
+      "name": "Portré Water Fit Skin Tint Ivory",
+      "grade": "D",
+      "group": "base",
+      "finish": "Tint / glow",
+      "desc": "Hydrating glow tone-up sunscreen (not the matte Blur Skin Tint). Candidate for a light, fresh base; actual match and whether it leaves a white cast on pale olive skin must be tested.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Brand",
+          "https://portre.co.kr/product/%EC%9B%8C%ED%84%B0-%ED%95%8F-%EC%8A%A4%ED%82%A8-%ED%8B%B4%ED%8A%B8-50ml/249/"
+        ],
+        [
+          "Product",
+          "https://global.oliveyoung.com/product/detail?prdtNo=GA260237630"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "functional"
+      ]
+    },
+    {
+      "id": 125,
+      "brand": "VIDIVICI",
+      "line": "Black Perfection Cover Fit Cushion",
+      "shade": "21N Ivory",
+      "name": "VIDIVICI Black Perfection Cover Fit Cushion 21N Ivory",
+      "grade": "D",
+      "group": "base",
+      "finish": "Cushion",
+      "desc": "Neutral light ivory beige for approximately 19–21 depth per retailer; official video confirms the exact shade. Swatch against jaw/neck; do not assume olive compatibility or shade depth from the season.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Official shade video",
+          "https://www.youtube.com/watch?v=LvQZ3R6FiKI"
+        ],
+        [
+          "Product",
+          "https://www.ballagrio.com/pl/products/vidivici-perfection-cover-fit-cushion?variant=47382175023321"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "functional"
+      ]
+    },
+    {
+      "id": 126,
+      "brand": "The Saem",
+      "line": "Cover Perfection Concealer Pencil",
+      "shade": "1.0 Clear Beige",
+      "name": "The Saem Cover Perfection Concealer Pencil 1.0 Clear Beige",
+      "grade": "D",
+      "group": "base",
+      "finish": "Kredka",
+      "desc": "Precise fair beige pencil for small blemishes or cleaning up lip contour. Brand swatch is pale peach-beige; match against actual skin before using it as a brightener. Not a general under-eye corrector or season-specific match.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Brand",
+          "https://www.thesaemcosmetic.com/en/product/item.php?it_id=1709006708"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "functional"
+      ]
+    },
+    {
+      "id": 127,
+      "brand": "NAMING.",
+      "line": "Fluffy Volume & Shading Duo",
+      "shade": "Soft Warm Brown",
+      "name": "NAMING. Fluffy Volume & Shading Duo Soft Warm Brown",
+      "grade": "D",
+      "group": "base",
+      "finish": "Puder",
+      "desc": "Pale matte highlight paired with restrained warm beige-brown shading, as seen in brand swatches. Useful for soft definition if the powder does not turn orange on olive skin. Compare with BBIA Macadamia/Toffee for more neutral shadows; no direct subtype endorsement verified.",
+      "looks": [],
+      "detail": true,
+      "links": [
+        [
+          "Product",
+          "https://global.oliveyoung.com/product/detail?prdtNo=GA251134922"
+        ],
+        [
+          "Brand swatches via retailer",
+          "https://www.dodoskin.com/products/naming-fluffy-volume-shading-duo-2-colors"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "functional"
+      ]
+    },
+    {
+      "id": 128,
+      "brand": "SHISEIDO",
+      "line": "RevitalEssence Loose Setting Powder",
+      "shade": "—",
+      "name": "SHISEIDO RevitalEssence Loose Setting Powder",
+      "grade": "D",
+      "group": "essentials",
+      "finish": "Puder",
+      "desc": "Translucent setting powder; shade/finish options include (01 Hydrating Glow or 02 Smoothing Matte). Prefer to test the finish and avoid unnecessary heavy powder around eyes; no palette-specific endorsement.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Brand",
+          "https://international.shiseido.co.jp/products/shiseido-revitalessence-loose-setting-powder-1012304310SHI.html"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "functional"
+      ]
+    },
+    {
+      "id": 129,
+      "brand": "JUNG SAEM MOOL",
+      "line": "Essential Mool Micro Fitting Mist",
+      "shade": "—",
+      "name": "JUNG SAEM MOOL Essential Mool Micro Fitting Mist",
+      "grade": "D",
+      "group": "essentials",
+      "finish": "Mgiełka",
+      "desc": "Fine, hydrating facial mist, color-neutral finishing/base-prep option. Not a shade match.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Brand",
+          "https://www.jungsaemmool.us/products/micro-mist-120ml-en-459fa4019e"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "functional"
+      ]
+    },
+    {
+      "id": 130,
+      "brand": "ETUDE",
+      "line": "Dr. Mascara Fixer",
+      "shade": "01 Natural",
+      "name": "ETUDE Dr. Mascara Fixer 01 Natural",
+      "grade": "D",
+      "group": "essentials",
+      "finish": "Rzęsy",
+      "desc": "Lash primer/fixer for curl retention; color-neutral functional option.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Product",
+          "https://www.hwahae.com/en/products/ETUDE-Dr-mascara-fixer-01-Natural/2055754"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "functional"
+      ]
+    },
+    {
+      "id": 131,
+      "brand": "CLIO",
+      "line": "Kill Lash Superproof Mascara",
+      "shade": "01 Long Curling",
+      "name": "CLIO Kill Lash Superproof Mascara 01 Long Curling",
+      "grade": "D",
+      "group": "essentials",
+      "finish": "Rzęsy",
+      "desc": "Classic black lengthening waterproof mascara with slim curved brush. Functional rather than palette-specific; use a very light coat if black looks stark. Brown mascara is generally a softer visual effect, but different shades/formulations should not be confused with 01 Long Curling.",
+      "looks": [],
+      "detail": false,
+      "links": [
+        [
+          "Brand",
+          "https://clubclio.shop/products/clio-kill-lash-superproof-mascara"
+        ]
+      ],
+      "source": "",
+      "tags": [
+        "functional"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "eyes",
+      "name": "Palety do oczu"
+    },
+    {
+      "id": "single",
+      "name": "Pojedyncze cienie"
+    },
+    {
+      "id": "liner",
+      "name": "Eyelinery w płynie"
+    },
+    {
+      "id": "pencil",
+      "name": "Kredki do oczu"
+    },
+    {
+      "id": "brow",
+      "name": "Brwi"
+    },
+    {
+      "id": "powder",
+      "name": "Róże pudrowe / palety"
+    },
+    {
+      "id": "liquid",
+      "name": "Róże w płynie i kremie"
+    },
+    {
+      "id": "lipliner",
+      "name": "Konturówki do ust"
+    },
+    {
+      "id": "lips",
+      "name": "Usta: satyna i połysk"
+    },
+    {
+      "id": "colour",
+      "name": "Colour Riche"
+    },
+    {
+      "id": "oil",
+      "name": "Plump Ambition"
+    },
+    {
+      "id": "matte",
+      "name": "Usta: matowe wykończenie"
+    },
+    {
+      "id": "base",
+      "name": "Cera / kontur / rozświetlenie"
+    },
+    {
+      "id": "essentials",
+      "name": "Utrwalanie / rzęsy"
+    }
+  ],
+  "looks": [
+    {
+      "id": 1,
+      "name": "Oat milk",
+      "note": "Jasna, neutralno-beżowa kompozycja",
+      "products": [
+        2,
+        17,
+        37
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Peach veil",
+      "note": "Brzoskwiniowe beże, delikatny koral i satyna",
+      "products": [
+        1,
+        11,
+        33
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Rose milk tea",
+      "note": "Przygaszony róż z beżowym podtonem",
+      "products": [
+        6,
+        16,
+        36
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Soft nude",
+      "note": "Stonowane, ciepłe odcienie na co dzień",
+      "products": [
+        3,
+        22,
+        45
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Caramel cream",
+      "note": "Mleczne brązy i karmel; więcej głębi na ustach",
+      "products": [
+        4,
+        25,
+        39
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Oat rose",
+      "note": "Różano-beżowe oko, róż i błyszczące usta",
+      "products": [
+        10,
+        26,
+        54
+      ]
+    }
+  ],
+  "picks": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12,
+    14,
+    22,
+    21,
+    33,
+    35,
+    36,
+    37
+  ],
+  "photoPacks": [
+    "photos-01.json",
+    "photos-02.json",
+    "photos-03.json",
+    "photos-04.json"
+  ]
+}
