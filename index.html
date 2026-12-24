@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src blob: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="color-scheme" content="light">
+<title>Personal Color Studio — 16 types</title>
+<style>
+:root{color-scheme:light;--ink:#252924;--muted:#646b63;--line:#d8dcd4;--paper:#f4f5f0;--accent:#496348;--zoom:1;--pos:0%;--x:50%}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1450px;margin:auto;padding:clamp(12px,3vw,32px);padding-bottom:max(24px,env(safe-area-inset-bottom))}
+h1,h2,p{margin:0}h1{font-size:clamp(26px,4vw,42px);letter-spacing:-.04em;line-height:1.12}header{margin-bottom:16px}header p{max-width:75ch;color:var(--muted);margin:7px 0}.eyebrow{letter-spacing:.13em;text-transform:uppercase;font-size:12px;font-weight:700;color:var(--accent);margin-bottom:6px}
+button,input,select{font:inherit;color:inherit}button,select{border:1px solid #c6ccc3;background:white;border-radius:9px;padding:8px 11px;min-height:44px;cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #6c825a;outline-offset:2px}.primary,button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:white}.primary{font-weight:650}button:disabled{opacity:.5;cursor:default}
+.photo-tools,.settings,.crop-controls{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0}.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.row p{flex:1;min-width:120px}.sub{color:var(--muted);font-size:13px}.photo-tools .sub{margin-top:5px}.photo-tools .row button:first-child{min-width:145px}.compact{gap:10px}.compact label{display:flex;align-items:center;gap:6px;min-height:44px;font-size:14px}.compact input{width:20px;height:20px;accent-color:var(--accent)}.compact select{min-width:64px}.settings{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.family-navigation{display:flex;align-items:center;gap:8px;margin:12px 0 6px}.family-navigation button{min-width:44px}.family-navigation select{flex:1;min-width:0;font-weight:650;max-width:300px}#families{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}#families button{font-size:14px;padding:6px 12px}.brief{font-size:13px;color:var(--muted);margin:6px 0}
+.compare{display:grid;grid-template-columns:repeat(var(--columns,2),minmax(0,1fr));gap:12px}.card{border:1px solid var(--line);background:#fff;border-radius:15px;overflow:hidden;min-width:0}.cardtop{padding:10px 12px;display:grid;gap:4px;min-width:0}.cardtop b{font-size:12px;letter-spacing:.08em;color:var(--muted)}.type-select{width:100%;min-width:0;font-weight:650;font-size:16px;padding:8px}.desc{color:var(--muted);font-size:12px;line-height:1.3;min-height:32px}.drape{padding:clamp(12px,3.8vw,48px);background:#aaa8a3}.portrait{width:100%;aspect-ratio:4/5;overflow:hidden;position:relative;background:#e6e3de;isolation:isolate}.portrait img{width:100%;height:100%;display:block;object-fit:cover;object-position:var(--x) var(--pos);transform:scale(var(--zoom));transform-origin:var(--x) var(--pos);image-orientation:from-image}.empty{height:100%;display:grid;place-items:center;text-align:center;padding:8px;color:#535951;font-size:13px}.chipline{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:14px;padding:8px 12px;gap:4px}.chipline span{color:var(--muted);font:11px ui-monospace,monospace}.swatches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;padding:0 12px 12px}.swatch{padding:0;min-width:0;min-height:36px;border:1px solid #0002;border-radius:6px;position:relative}.swatch.active{outline:2px solid #252525;outline-offset:1px}.swatch.active:after{content:"";position:absolute;inset:5px;border:1px solid white;border-radius:3px;box-shadow:0 0 0 1px #0006}.blind .type-select,.blind .desc,.blind .chipline{visibility:hidden}.blind .swatches{display:none}
+.crop-controls{margin-top:14px}.crop-controls h2{font-size:17px;margin-bottom:8px}.ranges{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px 20px}.range-row{display:grid;grid-template-columns:88px minmax(0,1fr) 42px;align-items:center;gap:7px;font-size:14px;min-height:44px}input[type=range]{width:100%;min-height:44px;accent-color:var(--accent)}.footer{margin-top:20px;border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:13px;max-width:95ch}.footer p+p{margin-top:9px}.footer a{color:var(--accent)}
+@media(max-width:700px){main{padding:12px 9px max(24px,env(safe-area-inset-bottom))}header{margin-bottom:10px}header p{font-size:13px}.photo-tools,.settings,.crop-controls{padding:9px;margin:8px 0}.photo-tools .row{gap:6px}.photo-tools .row button{flex:1 1 auto;padding:7px 9px;font-size:14px}.settings{display:block}.compact{gap:6px 10px}.compact button{font-size:14px;padding:6px 9px}.compact label{font-size:13px}.family-navigation{margin:9px 0 4px}.family-navigation select{max-width:none}#families{display:none}.brief{margin:4px 0 8px}.compare{gap:7px;grid-template-columns:repeat(2,minmax(0,1fr))}.compare[data-count="3"] .card:last-child{grid-column:1 / 2}.card{border-radius:12px}.cardtop{padding:7px 6px;gap:3px}.cardtop b{font-size:10px}.type-select{font-size:16px;padding:6px 3px;min-height:44px}.desc{font-size:11px;min-height:30px}.drape{padding:clamp(7px,2.5vw,14px)}.chipline{padding:7px 6px;font-size:12px;display:block}.chipline span{display:block;font-size:10px;overflow-wrap:anywhere}.swatches{gap:4px;padding:0 6px 8px}.swatch{min-height:32px}.ranges{grid-template-columns:1fr}.range-row{font-size:13px}.empty{font-size:12px}.footer{font-size:12px}}
+@media(max-width:360px){.type-select{font-size:16px}.desc{font-size:10px}.swatches{gap:3px}.cardtop{padding:6px 4px}.chipline{padding:6px 4px}.drape{padding:7px}}
+</style></head>
+<body><main>
+<header><div class="eyebrow">Personal color / comparison studio</div><h1>Find your balance of color</h1><p>Compare 16 personal color types across 15 color families using the same portrait. Photos never leave this browser.</p></header>
+<section class="photo-tools" aria-label="Portrait">
+<input id="photo" type="file" accept="image/*" hidden><input id="compatiblePhoto" type="file" accept="image/jpeg,image/png" hidden>
+<div class="row"><button id="choose" class="primary">Choose photo</button><button id="chooseCompatible" title="Ask iPhone for a compatible JPEG or PNG">JPEG / PNG mode</button><button id="clear" disabled>Clear</button></div><p id="photoStatus" class="sub" role="status">Choose a portrait from your photo library. Nothing is uploaded or saved.</p>
+</section>
+<section class="settings" aria-label="Comparison settings"><div class="row compact"><label for="count">Panels</label><select id="count"><option value="2">2</option><option value="3">3</option><option value="4">4</option></select><button id="swap">Swap A / B</button><button id="gray" aria-pressed="false">Neutral gray</button></div><div class="row compact"><label><input id="sync" type="checkbox" checked> Match colors</label><label><input id="blind" type="checkbox"> Hide labels</label></div></section>
+<div class="family-navigation"><button id="previous" aria-label="Previous color family">‹</button><select id="familySelect" aria-label="Color family"></select><button id="next" aria-label="Next color family">›</button></div>
+<div id="families" aria-label="Color families"></div><p id="brief" class="brief" role="status"></p>
+<div id="compare" class="compare"></div>
+<section class="crop-controls"><h2>Look closer</h2><p class="sub">Frame your face or zoom in around the eyes. Adjustments apply identically to each panel.</p><div class="ranges">
+<div class="range-row"><label for="zoom">Zoom</label><input id="zoom" type="range" min="1" max="3" step=".1" value="1"><output id="zoomVal">1×</output></div>
+<div class="range-row"><label for="position">Vertical crop</label><input id="position" type="range" min="0" max="100" step="1" value="0"><output id="posVal">0%</output></div>
+<div class="range-row"><label for="horizontal">Horizontal</label><input id="horizontal" type="range" min="0" max="100" step="1" value="50"><output id="xVal">50%</output></div></div>
+<div class="row"><button id="eyes">Eye-area zoom</button><button id="resetFrame">Reset crop</button></div></section>
+<div class="footer"><p><strong>How to read the comparison:</strong> look separately at perceived clarity, under-eye shadows and facial definition. Swap panels and hide labels to reduce bias. This is a color-surround comparison, not simulated reflected light or a diagnosis.</p><p><strong>Palette notes:</strong> the 16 type names are inspired by <a href="https://www.youtube.com/watch?v=NLw-WKS_oqU" target="_blank" rel="noopener noreferrer">UIREH’s naming explanation</a> (Soft = Mute, Clear = Bright). Each 15-color palette is illustrative, not an official fabric standard. Photos are decoded in memory on your device, resized for display without changing their relative colors, and discarded when you clear or reload. Site hosting may record normal page visit metadata, but the app does not transmit photos or personal data.</p></div>
+</main><script>
+const families=['Ivory / white','Beige','Taupe','Brown','Rose','Peach / blush','Red','Yellow','Olive','Sage / green','Teal','Blue','Lilac','Plum','Gray'];
+// Fifteen matched color families for each of the sixteen illustrative types.
+const types={
+'Spring Clear': {d:'Warm leaning · bright & clear',p:['#fff9e7','#f7d8ad','#ab8b78','#9d552b','#ff7687','#ffae79','#eb454a','#ffdf36','#9dbb3e','#66ce76','#12b6ad','#328bdf','#ba9df1','#b04982','#747c83']},
+'Spring True': {d:'Warm first · clear golden colors',p:['#fff4d8','#eed0a3','#b49678','#9b5729','#ee7e79','#f9b17a','#e65336','#f6cc39','#9bab43','#79bd63','#32a99a','#428dc5','#ba9abd','#a85764','#92948b']},
+'Spring Light': {d:'Light first · warm and fresh',p:['#fffbed','#f6dfbd','#d2baa7','#bc8767','#f3abae','#ffd0a8','#ef8b79','#f9e38c','#c3cb83','#a6d7a1','#84d1c5','#a2c9eb','#d8c1e8','#cb90a5','#bec3bf']},
+'Spring Soft': {d:'Warm-neutral · gently softened',p:['#faf2df','#e3c9a9','#bbaa92','#a17c62','#d49a91','#e9b69a','#cc776a','#e0c47e','#abb17a','#92b68d','#6cb1a6','#88a9bf','#bfa9cb','#a67d97','#a7aaa0']},
+'Summer Light': {d:'Light first · cool and airy',p:['#f8fafd','#e9deda','#c8bac6','#b6a1a0','#ecb7cb','#f3c1c2','#dd8fa8','#f1e8af','#c4cbb0','#b1d5ca','#9dd6d8','#b2d2ef','#d4c7ed','#bc9ec4','#c4cbd3']},
+'Summer True': {d:'Cool first · fresh, not intensely saturated',p:['#f4f4fa','#d8cbd0','#a297ac','#817281','#cf84ac','#e1a3b6','#c65580','#e5dda4','#a4b39b','#82b8ae','#61aab6','#6c9ac5','#ada4db','#97689f','#969eae']},
+'Summer Soft (Mute)': {d:'Cool-neutral · low chroma',p:['#f2eef0','#d3c8c7','oklch(.64 .027 305)','#8d777c','oklch(.64 .06 330)','#d1a5ac','#b26d83','#d6cda1','#a2a88f','oklch(.64 .054 178)','#729b9c','#8298b0','#b3a7c7','#997d9a','#9196a1']},
+'Summer Deep': {d:'Cool · deeper and muted',p:['#e6e4ea','#c1b2b7','#817488','#69545f','#9f698f','#ba879f','#944764','#c2b97f','#738a76','#638c84','#487c88','#516d9c','#8c82b6','#745378','#626b7e']},
+'Autumn Soft (Mute)': {d:'Warm-neutral · muted medium tones',p:['#f3eddf','#d4bda2','oklch(.64 .027 77)','#8b6653','oklch(.64 .06 40)','#cf9d86','#b86a55','#c7aa66','#94955e','oklch(.64 .054 125)','#6f9691','#788ea3','#a199b0','#976f7c','#8b8b80']},
+'Autumn True': {d:'Warm first · earthy and golden',p:['#f3e5c7','#d7ae7b','#a38d6a','#8e512c','#b96b5e','#d99a6b','#ad4c32','#c49b36','#85843e','#81935f','#467e71','#507a90','#92829f','#815461','#888474']},
+'Autumn Deep': {d:'Warm · rich and dark',p:['#e9dcc6','#be9b75','#847458','#604129','#984b48','#ba7755','#8e3128','#aa812b','#626a32','#596b4d','#285e5a','#32566c','#79647e','#613948','#555b51']},
+'Autumn Light': {d:'Warm-neutral · light & softly muted',p:['#faf2e2','#e8d4b6','oklch(.81 .027 77)','#b9a08c','oklch(.81 .06 40)','#e9c2a9','#d59b89','#e6d39a','#c5c58d','oklch(.81 .054 125)','#a2c7be','#a8bccc','#c4b8cc','#c0a1a8','#b9b8aa']},
+'Winter Clear': {d:'Cool-neutral · vivid & high contrast',p:['#ffffff','#eee0dc','#a296ad','#553941','#ff4e9d','#ff93ab','#ee144c','#f5e54e','#83a747','#4ed699','#00b9bb','#1659de','#b483fa','#a831bd','#404858']},
+'Winter True': {d:'Cool first · clear & intense',p:['#ffffff','#e4dbe3','#9084aa','#483748','#e34299','#ee87af','#cb1852','#e7e67a','#69975e','#3ab587','#009caa','#254fc5','#a181ef','#86329d','#4b546b']},
+'Winter Deep': {d:'Cool · deep & intense',p:['#fcfbff','#c6bdc9','#6e657d','#403340','#ad3975','#cd7795','#a20d3c','#c6bd58','#456540','#347b68','#00666b','#263f92','#7a67bb','#612676','#303847']},
+'Winter Soft': {d:'Cool · reduced intensity with depth',p:['#f3f1f5','#d0c3cd','#8a8191','#675060','#b36c98','#d09cae','#a7476b','#d5d0a2','#818c76','#6c9e90','#507f8a','#5875a4','#9c8bc3','#855e91','#626b80']}
+};
+const order=Object.keys(types), selected=['Autumn Soft (Mute)','Autumn Light','Summer Soft (Mute)','Winter Soft'], chosen=[4,4,4,4];
+const $=s=>document.querySelector(s), compare=$('#compare'), familyWrap=$('#families'), familySelect=$('#familySelect'), count=$('#count');
+let family=4,photoSrc=null,grayMode=false,photoRequest=0;
+function n(){return +count.value}
+function displayName(type){return type==='Autumn Soft (Mute)'?'Autumn Mute':type==='Summer Soft (Mute)'?'Summer Mute':type}
+function button(label,fn,attrs={}){const b=document.createElement('button');b.type='button';b.textContent=label;for(const [k,v] of Object.entries(attrs))b.setAttribute(k,v);b.addEventListener('click',fn);return b}
+families.forEach((f,i)=>{const op=document.createElement('option');op.value=String(i);op.textContent=f;familySelect.append(op)});
+function familyText(){return grayMode?'Neutral gray baseline':families[family]+' · '+($('#sync').checked?'matched across panels':'individual colors may differ')}
+function makeFamilies(){familyWrap.replaceChildren(...families.map((name,i)=>button(name,()=>setFamily(i),{'aria-pressed':String(i===family&&!grayMode)})));$('#brief').textContent=familyText();familySelect.value=String(family);$('#gray').setAttribute('aria-pressed',String(grayMode))}
+function setFamily(i){family=(i+families.length)%families.length;grayMode=false;chosen.fill(family);render()}
+function setSwatch(i,j){grayMode=false;family=j;if($('#sync').checked)chosen.fill(j);else chosen[i]=j;render()}
+function render(){
+ makeFamilies();compare.style.setProperty('--columns',n());compare.setAttribute('data-count',String(n()));compare.classList.toggle('blind',$('#blind').checked);
+ compare.replaceChildren();
+ for(let i=0;i<n();i++){
+ const type=selected[i],t=types[type],idx=chosen[i],color=grayMode?'#aaa8a3':t.p[idx];
+ const card=document.createElement('article');card.className='card';
+ const top=document.createElement('div');top.className='cardtop';
+ const letter=document.createElement('b');letter.textContent='PANEL '+String.fromCharCode(65+i);
+ const picker=document.createElement('select');picker.className='type-select';picker.setAttribute('aria-label','Type for panel '+String.fromCharCode(65+i));
+ for(const name of order){const op=document.createElement('option');op.value=name;op.textContent=displayName(name);picker.append(op)}
+ picker.value=type;picker.addEventListener('change',()=>{selected[i]=picker.value;render()});
+ const desc=document.createElement('span');desc.className='desc';desc.textContent=t.d;top.append(letter,picker,desc);
+ const drape=document.createElement('div');drape.className='drape';drape.style.backgroundColor=color;
+ const portrait=document.createElement('div');portrait.className='portrait';
+ if(photoSrc){const img=document.createElement('img');img.alt='Selected portrait';img.src=photoSrc;portrait.append(img)}else{const empty=document.createElement('div');empty.className='empty';empty.textContent='Choose photo to compare';portrait.append(empty)}
+ drape.append(portrait);
+ const chip=document.createElement('div');chip.className='chipline';const strong=document.createElement('strong');strong.textContent=grayMode?'Neutral gray':families[idx];const code=document.createElement('span');code.textContent=color;chip.append(strong,code);
+ const sw=document.createElement('div');sw.className='swatches';t.p.forEach((c,j)=>{const b=button('',()=>setSwatch(i,j),{'aria-label':displayName(type)+' — '+families[j],title:families[j]+' · '+c});b.style.backgroundColor=c;b.className='swatch'+(j===idx&&!grayMode?' active':'');sw.append(b)});
+ card.append(top,drape,chip,sw);compare.append(card)
+ }
+ $('#clear').disabled=!photoSrc
+}
+function setFrame(){const z=$('#zoom').value,y=$('#position').value,x=$('#horizontal').value;document.documentElement.style.setProperty('--zoom',z);document.documentElement.style.setProperty('--pos',y+'%');document.documentElement.style.setProperty('--x',x+'%');$('#zoomVal').textContent=z+'×';$('#posVal').textContent=y+'%';$('#xVal').textContent=x+'%'}
+function resetFrame(){$('#zoom').value='1';$('#position').value='0';$('#horizontal').value='50';setFrame()}
+function decodeImage(src){return new Promise((resolve,reject)=>{const img=new Image();img.onload=()=>resolve(img);img.onerror=()=>reject(new Error('Unsupported or damaged photo'));img.src=src})}
+async function localPortrait(file,request){
+ if(file.size>60*1024*1024)throw new Error('Photo is too large');
+ const raw=URL.createObjectURL(file);
+ try{
+  const img=await decodeImage(raw);
+  if(!img.naturalWidth||!img.naturalHeight)throw new Error('No image dimensions');
+  if(request!==photoRequest)return null;
+  const scale=Math.min(1,1800/Math.max(img.naturalWidth,img.naturalHeight));
+  const canvas=document.createElement('canvas');
+  canvas.width=Math.max(1,Math.round(img.naturalWidth*scale));canvas.height=Math.max(1,Math.round(img.naturalHeight*scale));
+  const ctx=canvas.getContext('2d',{alpha:false,colorSpace:'srgb'});
+  if(!ctx)throw new Error('No canvas context');
+  ctx.fillStyle='#eeeeee';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(img,0,0,canvas.width,canvas.height);
+  // A decoder/canvas failure can yield an entirely black frame. Detect it and ask for a different format rather than showing a misleading comparison.
+  const test=document.createElement('canvas');test.width=12;test.height=12;const tctx=test.getContext('2d',{willReadFrequently:true});tctx.drawImage(canvas,0,0,12,12);
+  const bytes=tctx.getImageData(0,0,12,12).data;
+  if(bytes.every((v,i)=>i%4===3||v<=2))throw new Error('Blank or black image');
+  // A bounded in-memory JPEG gives the panels identical orientation and dimensions and avoids repeated large HEIC decodes on iOS.
+  const result=canvas.toDataURL('image/jpeg',.94);
+  if(!result.startsWith('data:image/jpeg')||result.length<100)throw new Error('Failed to convert image');
+  await decodeImage(result);
+  canvas.width=0;canvas.height=0;
+  return result
+ }finally{URL.revokeObjectURL(raw)}
+}
+async function choosePhoto(input){
+ const f=input.files&&input.files[0];if(!f)return;
+ const request=++photoRequest;$('#photoStatus').textContent='Preparing photo on this device…';$('#clear').disabled=false;
+ try{const src=await localPortrait(f,request);if(request!==photoRequest||!src)return;photoSrc=src;resetFrame();$('#photoStatus').textContent='Photo ready. It stays in this tab.';render()}
+ catch(e){if(request!==photoRequest)return;$('#photoStatus').textContent='Could not display this photo. Try JPEG / PNG mode or an iPhone screenshot of the photo. The previous portrait, if any, is unchanged.';$('#clear').disabled=!photoSrc}
+ finally{input.value=''}
+}
+$('#choose').addEventListener('click',()=>$('#photo').click());$('#chooseCompatible').addEventListener('click',()=>$('#compatiblePhoto').click());
+$('#photo').addEventListener('change',()=>choosePhoto($('#photo')));$('#compatiblePhoto').addEventListener('change',()=>choosePhoto($('#compatiblePhoto')));
+$('#clear').addEventListener('click',()=>{photoRequest++;photoSrc=null;$('#photo').value='';$('#compatiblePhoto').value='';$('#photoStatus').textContent='No photo selected. Nothing is stored.';resetFrame();render()});
+count.addEventListener('change',render);
+$('#sync').addEventListener('change',()=>{if($('#sync').checked)chosen.fill(family);render()});
+$('#blind').addEventListener('change',render);
+$('#swap').addEventListener('click',()=>{[selected[0],selected[1]]=[selected[1],selected[0]];[chosen[0],chosen[1]]=[chosen[1],chosen[0]];render()});
+$('#previous').addEventListener('click',()=>setFamily(family-1));$('#next').addEventListener('click',()=>setFamily(family+1));familySelect.addEventListener('change',()=>setFamily(+familySelect.value));
+$('#gray').addEventListener('click',()=>{grayMode=!grayMode;render()});
+['#zoom','#position','#horizontal'].forEach(id=>$(id).addEventListener('input',setFrame));
+$('#resetFrame').addEventListener('click',resetFrame);
+$('#eyes').addEventListener('click',()=>{$('#zoom').value='2';$('#position').value='27';$('#horizontal').value='50';setFrame();compare.scrollIntoView({block:'nearest',behavior:'smooth'})});
+setFrame();render();
+</script></body></html>
